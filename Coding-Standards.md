@@ -1,1 +1,12 @@
-## These are the coding standards for the Fresh Air Team
+### Coding Standards
+
+- CamelCase everything but components
+- Tab spacing 
+- No switch cases
+- Apply SMELL
+- Break components down and each does one thing
+- Use import where you can
+- Export each function 
+- Arrow functions for components
+- Use normal CSS
+- Keep the dial
