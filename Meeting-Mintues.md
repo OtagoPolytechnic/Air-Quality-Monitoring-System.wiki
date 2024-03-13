@@ -30,3 +30,42 @@
 * Time finished:  N/A
 
 ***
+## Fresh Air Meeting
+
+* Meeting Date: 13/3
+* Time started: Teams chat again
+* Attendees: Team
+* Apologies: No-one
+## Notes: We had a teams chat again today
+
+* What have you done?
+	* Declan - I am working on css and waiting for the backend to be implemented. 
+	* Josh	 -
+	* Deacon -
+	* Nigel - Still reading up on docker, Making progress
+
+
+
+* What are you planning to do?
+	* Declan - 
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+
+* What are the barriers to getting this done?
+	* Declan - no issues
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+
+
+* Time finished:  N/A
+
+***
+
+
+Task List markdown but it needs task in it to work
+
+- teams meeting [ ] 
+- get information from everyone [ ] 
+- [ ] 
