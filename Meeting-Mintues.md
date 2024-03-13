@@ -43,7 +43,7 @@
 * What have you done?
 	* Declan - I am working on css and waiting for the backend to be implemented. 
 	* Josh	 -
-	* Deacon -
+	* Deacon - I've begun shifting over the webhook to our repo for when all the necessary tools are in place for it.
 	* Nigel - Still reading up on docker, Making progress
 
 
@@ -57,7 +57,7 @@
 * What are the barriers to getting this done?
 	* Declan - no issues
 	* Josh	 -
-	* Deacon -
+	* Deacon - no issues
 	* Nigel -
 
 
