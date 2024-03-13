@@ -4,7 +4,8 @@
 * Time started: 1:30pm
 * Attendees: Team
 * Apologies: 
-## Notes: We had a team chat today - 
+## Notes: 
+####We had a teams chat today 
 
 * What have you done?
 	* Declan - No response
@@ -36,7 +37,8 @@
 * Time started: Teams chat again
 * Attendees: Team
 * Apologies: No-one
-## Notes: We had a teams chat again today
+## Notes: 
+####We had a teams chat again today
 
 * What have you done?
 	* Declan - I am working on css and waiting for the backend to be implemented. 
