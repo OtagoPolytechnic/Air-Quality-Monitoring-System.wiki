@@ -1,4 +1,4 @@
-## Fresh Air Meeting
+## Fresh Air Meeting 12/3
 
 * Meeting Date: Teams chat 12/3
 * Time started: 1:30pm
@@ -31,7 +31,7 @@
 * Time finished:  N/A
 
 ***
-## Fresh Air Meeting
+## Fresh Air Meeting 13/3
 
 * Meeting Date: 13/3
 * Time started: Teams chat again
