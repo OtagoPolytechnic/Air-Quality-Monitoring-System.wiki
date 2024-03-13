@@ -64,8 +64,8 @@
 ***
 
 
-Task List markdown but it needs task in it to work
+Task List markdown but it needs task in it to work.
 
-- teams meeting [ ] 
-- get information from everyone [ ] 
+- [ ] 
+- [ ] 
 - [ ] 
