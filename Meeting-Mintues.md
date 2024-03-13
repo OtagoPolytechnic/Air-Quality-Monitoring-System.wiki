@@ -5,7 +5,7 @@
 * Attendees: Team
 * Apologies: 
 ## Notes: 
-####We had a teams chat today 
+#### We had a teams chat today 
 
 * What have you done?
 	* Declan - No response
@@ -38,7 +38,7 @@
 * Attendees: Team
 * Apologies: No-one
 ## Notes: 
-####We had a teams chat again today
+#### We had a teams chat again today
 
 * What have you done?
 	* Declan - I am working on css and waiting for the backend to be implemented. 
