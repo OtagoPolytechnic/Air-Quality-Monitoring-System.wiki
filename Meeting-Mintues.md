@@ -8,7 +8,7 @@
 #### We had a teams chat today 
 
 * What have you done?
-	* Declan - No response
+	* Declan -
 	* Josh	 - My status hasn’t changed 
 	* Deacon - Same as yesterday 
 	* Nigel - My barrier is that docker is hard
