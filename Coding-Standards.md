@@ -10,3 +10,5 @@
 - Arrow functions for components
 - Use normal CSS
 - Keep the dial
+- Write up a test plan for the pull requests
+
