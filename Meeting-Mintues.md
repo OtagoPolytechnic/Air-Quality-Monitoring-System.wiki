@@ -71,3 +71,89 @@ Task List markdown but it needs task in it to work.
 - [ ] 
 - [ ] 
 - [ ] 
+
+***
+
+## Fresh Air Meeting 14/3
+
+* Meeting Date: 14/3
+* Time started: 1:10
+* Attendees: Declan, Nigel, Deacon, Josh
+* Apologies: 
+## Notes: 
+
+* What have you done?
+	* Declan - implent the work that has been done on the frontend - change css styles etc 
+	* Josh	 - did the backbones for the backend part
+	* Deacon - Finished up webhook, written the test for it
+	* Nigel - nothing
+
+
+
+* What are you planning to do?
+	* Declan - getting the CSS done - change sizes screen, phone, and other
+	* Josh	 - last touches for the backend
+	* Deacon - finish up the readme for it
+	* Nigel - build a docker image on NGINX
+
+* What are the barriers to getting this done?
+	* Declan - none
+	* Josh	 - none
+	* Deacon - none
+	* Nigel - Docker is hard 
+
+
+* Time finished: 1:18
+
+***
+
+
+Task List markdown but it needs task in it to work
+
+- [ ] 
+- [ ] 
+- [ ] 
+
+***
+
+## Fresh Air Meeting
+
+* Meeting Date:
+* Time started: 
+* Attendees: 
+* Apologies: 
+## Notes: 
+
+* What have you done?
+	* Declan -
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+
+
+
+* What are you planning to do?
+	* Declan - 
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+
+* What are the barriers to getting this done?
+	* Declan -
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+
+
+* Time finished: 
+
+***
+
+
+Task List markdown but it needs task in it to work
+
+- [ ] 
+- [ ] 
+- [ ] 
+
+***
