@@ -116,41 +116,36 @@ Task List markdown but it needs task in it to work
 
 ***
 
-## Fresh Air Meeting 18/3
+## Fresh Air Meeting 15/3
 
 * Meeting Date:
 * Time started: 
-* Attendees: Tracy, Deacon, Declan
-* Apologies: Nigel, Josh
-## Notes: 
+* Attendees: 
+* Apologies: 
+## Notes: Teams chat today
 
 * What have you done?
-	* Declan - not much, got the CSS working on a smaller screen
+	* Declan -
 	* Josh	 -
-	* Deacon - done a code review for Declan
-	* Nigel -
-        * Tracy - I have got two code reviews done, and updated the Risk Management plan for this sprint
-
-
-
-
-
+	* Deacon -
+	* Nigel - I'm going ok, went into the new VM today and installed docker, made ssh key and added to github so I was able to clone the repo onto it
+	* Tracy - More work on the Risk plan
 
 
 
 * What are you planning to do?
-	* Declan - 
+	* Declan -
 	* Josh	 -
-	* Deacon - Need to talk to Martin with a query
+	* Deacon -
 	* Nigel -
-
+	* Tracy -
 
 * What are the barriers to getting this done?
-	* Declan - None
+	* Declan -
 	* Josh	 -
-	* Deacon - None
-	* Nigel -
-
+	* Deacon -
+	* Nigel - (I) couldn't get anything in the browser after doing so... not sure why it's not working yet.
+	* Tracy -
 
 
 * Time finished: 
@@ -164,38 +159,38 @@ Task List markdown but it needs task in it to work
 - [ ] 
 - [ ] 
 
-***
+***	
 
-## Fresh Air Meeting
+## Fresh Air Meeting 18/3
 
 * Meeting Date:
-* Time started: 
-* Attendees: 
-* Apologies: 
+* Time started: 1:05
+* Attendees: Tracy, Deacon, Declan
+* Apologies: Nigel, Josh
 ## Notes: 
 
 * What have you done?
-	* Declan -
+	* Declan - Not much, but I have got the CSS working on smaller screens. 
 	* Josh	 -
-	* Deacon -
+	* Deacon - Done a code review, waiting for one more to be ready to review
 	* Nigel -
-	* Tracy - 
+	* Tracy - Done two code reviews, updated the Risk Plan - this will be an ongoing task throughout the project as it will be constantly changing.
 
 
 
 * What are you planning to do?
-	* Declan -
+	* Declan - Look over code reviews
 	* Josh	 -
-	* Deacon -
+	* Deacon - Need to talk to Martin
 	* Nigel -
-	* Tracy -
+	* Tracy - Another code review when it is ready.
 
 * What are the barriers to getting this done?
-	* Declan -
+	* Declan - None
 	* Josh	 -
-	* Deacon -
+	* Deacon - None
 	* Nigel -
-	* Tracy -
+	* Tracy - Pull request not done yet
 
 
 * Time finished: 
