@@ -116,33 +116,41 @@ Task List markdown but it needs task in it to work
 
 ***
 
-## Fresh Air Meeting
+## Fresh Air Meeting 18/3
 
 * Meeting Date:
 * Time started: 
-* Attendees: 
-* Apologies: 
+* Attendees: Tracy, Deacon, Declan
+* Apologies: Nigel, Josh
 ## Notes: 
 
 * What have you done?
-	* Declan -
+	* Declan - not much, got the CSS working on a smaller screen
 	* Josh	 -
-	* Deacon -
+	* Deacon - done a code review for Declan
 	* Nigel -
+        * Tracy - I have got two code reviews done, and updated the Risk Management plan for this sprint
+
+
+
+
+
 
 
 
 * What are you planning to do?
 	* Declan - 
 	* Josh	 -
-	* Deacon -
+	* Deacon - Need to talk to Martin with a query
 	* Nigel -
 
+
 * What are the barriers to getting this done?
-	* Declan -
+	* Declan - None
 	* Josh	 -
-	* Deacon -
+	* Deacon - None
 	* Nigel -
+
 
 
 * Time finished: 
@@ -157,3 +165,48 @@ Task List markdown but it needs task in it to work
 - [ ] 
 
 ***
+
+## Fresh Air Meeting
+
+* Meeting Date:
+* Time started: 
+* Attendees: 
+* Apologies: 
+## Notes: 
+
+* What have you done?
+	* Declan -
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+	* Tracy - 
+
+
+
+* What are you planning to do?
+	* Declan -
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+	* Tracy -
+
+* What are the barriers to getting this done?
+	* Declan -
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+	* Tracy -
+
+
+* Time finished: 
+
+***
+
+
+Task List markdown but it needs task in it to work
+
+- [ ] 
+- [ ] 
+- [ ] 
+
+***	
