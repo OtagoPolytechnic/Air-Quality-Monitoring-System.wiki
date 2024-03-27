@@ -1,4 +1,4 @@
-## Sprint 1 Retrospective
+## Sprint 1 Retrospective meeting held 28/3
 
 #### What went well during this sprint?
 
