@@ -252,13 +252,14 @@ Task List markdown but it needs task in it to work
 
 ***
 
-## Fresh Air Meeting
+## Fresh Air Meeting 
 
-* Meeting Date:
-* Time started: 
-* Attendees: 
+* Meeting Date: 28/3
+* Time started: 13:10
+* Attendees: Josh, Declan, Nigel, Deacon, Tracy
 * Apologies: 
 ## Notes: 
+Today we had a quick catch up, we are mid sprint, so the team are working on coding still. Pull requests have been created. 
 
 * What have you done?
 	* Declan -
@@ -297,13 +298,15 @@ Task List markdown but it needs task in it to work
 
 ***	
 
-## Fresh Air Meeting
+## Fresh Air Meeting 4/4
 
-* Meeting Date:
-* Time started: 
-* Attendees: 
+* Meeting Date: 4/4
+* Time started: 1:20
+* Attendees: Josh, Deacon, Nigel, Declan, Tracy
 * Apologies: 
 ## Notes: 
+Today was a quick meeting - our sprint ends today and we are getting work pushed into staging for testing.
+We are also going to plan the next sprint everyone has been working on pull requests and code reviews ready for the end of sprint. 
 
 * What have you done?
 	* Declan -
