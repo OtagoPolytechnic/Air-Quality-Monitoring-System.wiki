@@ -345,7 +345,7 @@ Task List markdown but it needs task in it to work
 
 ***	
 
-## Fresh Air Meeting
+## Fresh Air Meeting 8/4
 
 * Meeting Date:
 * Time started: 
@@ -354,16 +354,16 @@ Task List markdown but it needs task in it to work
 ## Notes: 
 
 * What have you done?
-	* Declan -
-	* Josh	 -
-	* Deacon -
-	* Nigel -
+	* Declan - 
+	* Josh	 - 
+	* Deacon - broke some user stories down and put checkboxes in
+	* Nigel - updated the deployment in staging, 
 	* Tracy - 
 
 
 
 * What are you planning to do?
-	* Declan -
+	* Declan - get some user stories started.
 	* Josh	 -
 	* Deacon -
 	* Nigel -
