@@ -402,7 +402,7 @@ Task List markdown but it needs task in it to work
 	* Declan - starting documentation for today and getting on to doing pages
 	* Josh	 - haven't started anything yet 
 	* Deacon - done backend piece for adding a room number 
-	* Nigel - working on docker fixed some issues created others
+	* Nigel -  working on docker fixed some issues created others
 	* Tracy - 
 
 
