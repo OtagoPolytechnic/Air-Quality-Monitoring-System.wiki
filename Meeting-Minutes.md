@@ -390,19 +390,19 @@ Task List markdown but it needs task in it to work
 
 ***	
 
-## Fresh Air Meeting
+## Fresh Air Meeting 11/4
 
-* Meeting Date:
+* Meeting Date: 11/4
 * Time started: 
 * Attendees: 
 * Apologies: 
 ## Notes: 
 
 * What have you done?
-	* Declan -
-	* Josh	 -
-	* Deacon -
-	* Nigel -
+	* Declan - starting documentation for today and getting on to doing pages
+	* Josh	 - haven't started anything yet 
+	* Deacon - done backend piece for adding a room number 
+	* Nigel - working on docker fixed some issues created others
 	* Tracy - 
 
 
@@ -410,13 +410,13 @@ Task List markdown but it needs task in it to work
 * What are you planning to do?
 	* Declan -
 	* Josh	 -
-	* Deacon -
+	* Deacon - tests
 	* Nigel -
 	* Tracy -
 
 * What are the barriers to getting this done?
 	* Declan -
-	* Josh	 -
+	* Josh	 - learning cypress
 	* Deacon -
 	* Nigel -
 	* Tracy -
