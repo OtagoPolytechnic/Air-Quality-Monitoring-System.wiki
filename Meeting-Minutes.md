@@ -435,6 +435,52 @@ Task List markdown but it needs task in it to work
 
 ***	
 
+## Fresh Air Meeting 29/4
+
+* Meeting Date:
+* Time started: 
+* Attendees: 
+* Apologies: 
+## Notes: 
+
+
+* What have you done?
+	* Declan - created rooms and done some documentation.
+	* Josh	 - done majority of component testing. 
+	* Deacon - made a trawler to update a room and set up a git hub actions test suite and fixed the webhook tests. 
+	* Nigel - worked on proxy server but it doesn't work as it should. Have some ideas on how to fix it though 
+	* Tracy - got navbar and drop down created as per issues assigned
+
+
+
+* What are you planning to do?
+	* Declan - comment code and get pull request done
+	* Josh	 - finish testing today,
+	* Deacon - Code reviews
+	* Nigel - Reviews for Thursday, 
+	* Tracy - Code reviews
+
+* What are the barriers to getting this done?
+	* Declan - No barriers
+	* Josh	 - No barriers
+	* Deacon - No barriers
+	* Nigel - No barriers
+	* Tracy - No barriers
+
+
+* Time finished: 
+
+***
+
+
+Task List markdown but it needs task in it to work
+
+- [ ] 
+- [ ] 
+- [ ] 
+
+***		
+
 ## Fresh Air Meeting
 
 * Meeting Date:
