@@ -28,9 +28,15 @@
 
 #### What went well during this sprint?
 
+We got everything in on time
+
 #### What did not go so well during this sprint?
 
+communication
+
 #### Overall, what can we do better next time?
+
+better communication, user stories.
 
 #### What do we want to bring forward as some iterative changes for the next sprint?
 
