@@ -481,29 +481,29 @@ Task List markdown but it needs task in it to work
 
 ***		
 
-## Fresh Air Meeting
+## Fresh Air Meeting 9 May
 
 * Meeting Date:
-* Time started: 
-* Attendees: 
+* Time started: 1:10
+* Attendees: Whole team
 * Apologies: 
 ## Notes: 
 
 * What have you done?
-	* Declan -
-	* Josh	 -
-	* Deacon -
-	* Nigel -
-	* Tracy - 
+	* Declan - Made some issues for the board
+	* Josh	 - Still working on Cypress
+	* Deacon - installed Tailwind so we can branch off staging and use it
+	* Nigel  - Trying to get nginx working properly 
+	* Tracy  - Got the sprint board tidied up
 
 
 
 * What are you planning to do?
-	* Declan -
-	* Josh	 -
-	* Deacon -
-	* Nigel -
-	* Tracy -
+	* Declan - work on the issues
+	* Josh	 - work on cypress
+	* Deacon - work on issues from board
+	* Nigel  - work on the API 
+	* Tracy  - make the navbar into Tailwind
 
 * What are the barriers to getting this done?
 	* Declan -
