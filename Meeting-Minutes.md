@@ -573,6 +573,51 @@ Task List markdown but it needs task in it to work
 
 ## Fresh Air Meeting
 
+* Meeting Date: 16/5
+* Time started: 13:15
+* Attendees: Whole team
+* Apologies: 
+## Notes: 
+
+* What have you done?
+	* Declan - all work finished for code reviews
+	* Josh	 - finished two branches
+	* Deacon - piece finished and ready for review, dropdown and everything in render. 
+	* Nigel -  got the backend to start working once pushed it should work. 
+	* Tracy -  got tied up with other assignments and work this week so will push my piece to the next sprint. 
+
+
+
+* What are you planning to do?
+	* Declan - finishing off code reviews. 
+	* Josh	 - do some reviews
+	* Deacon - code reviews 
+	* Nigel - code reviews
+	* Tracy -
+
+* What are the barriers to getting this done?
+	* Declan -
+	* Josh	 -
+	* Deacon -
+	* Nigel -
+	* Tracy - 
+
+
+* Time finished: 
+
+***
+
+
+Task List markdown but it needs task in it to work
+
+- [ ] 
+- [ ] 
+- [ ] 
+
+***	
+
+## Fresh Air Meeting
+
 * Meeting Date:
 * Time started: 
 * Attendees: 
