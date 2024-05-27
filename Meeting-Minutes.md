@@ -660,3 +660,77 @@ Task List markdown but it needs task in it to work
 - [ ] 
 
 ***	
+
+Fresh Air Meeting
+Meeting Date: 
+Time started: 
+Attendees: Nigel, Declan, Tracy
+Apologies: Deacon, Josh
+Notes:
+What have you done?
+
+Declan - got live data working
+Josh - 
+Deacon - 
+Nigel - made the pull request
+Tracy - 
+What are you planning to do?
+
+Declan - code reviews, gages
+Josh -
+Deacon -
+Nigel - code reviews,
+Tracy - 
+What are the barriers to getting this done?
+
+Declan -
+Josh -
+Deacon -
+Nigel -
+Tracy -
+Time finished:
+
+Task List markdown but it needs task in it to work
+
+[ ]
+[ ]
+[ ]
+
+***
+
+Fresh Air Meeting
+Meeting Date: 23/5
+Time started: 1:05
+Attendees: whole team
+Apologies:
+Notes:
+What have you done?
+
+Declan - got the live data coming in -
+Josh - nearly finished tasks
+Deacon - piece almost done just need to write documentation,
+Nigel - script is done
+Tracy - research for Tailwind Navbar
+What are you planning to do?
+
+Declan - need to do some code commenting and look at some different guages for use maybe at a later date.
+Josh -
+Deacon -
+Nigel - write up some docs for it.
+Tracy - work on Navbar and get it done
+What are the barriers to getting this done?
+
+Declan -
+Josh -
+Deacon -
+Nigel -
+Tracy -
+Time finished:
+
+Task List markdown but it needs task in it to work
+
+[ ]
+[ ]
+[ ]
+
+***
