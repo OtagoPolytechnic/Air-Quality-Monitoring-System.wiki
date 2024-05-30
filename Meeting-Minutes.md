@@ -734,3 +734,40 @@ Task List markdown but it needs task in it to work
 [ ]
 
 ***
+
+Fresh Air Meeting
+Meeting Date: 30/5
+Time started: 1:20
+Attendees: whole team
+Apologies:
+Notes: We have got all the work done and we aim to get it pushed into staging today, and if it is ok and all works we will push it into main after we hav had approval. 
+What have you done?
+
+Declan -
+Josh - 
+Deacon -  
+Nigel - 
+Tracy - 
+What are you planning to do?
+
+Declan - 
+Josh -
+Deacon -
+Nigel - 
+Tracy - 
+What are the barriers to getting this done?
+
+Declan -
+Josh -
+Deacon -
+Nigel -
+Tracy -
+Time finished:
+
+Task List markdown but it needs task in it to work
+
+[ ]
+[ ]
+[ ]
+
+***
