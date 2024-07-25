@@ -1,5 +1,5 @@
 # Here are our teams Coding Standards.
-## This is a living document so please update if there are is anything new you want to add.
+### This is a living document so please update if there are is anything new you want to add.
 
 * Use CamelCase naming convention for everything but components
 * Tab spacing
