@@ -1,1 +1,0 @@
-## Team retrospective for end of each sprint
