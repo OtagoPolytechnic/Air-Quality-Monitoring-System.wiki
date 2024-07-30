@@ -4,7 +4,7 @@ Online stand up:
 
 Declan: I have been looking into the deployment infrastructure that has been done for the project, I plan to continue getting my issues done. No issues so far.
 
-Josh:
+Josh: I have added a today button and will look into doing the other shortcuts later today. I have no barriers.
 
 Decon: Today I fixed the test suite issue failing in git actions. I'll start looking into the other issues this afternoon. No barriers today
 
