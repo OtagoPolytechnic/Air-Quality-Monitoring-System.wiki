@@ -17,6 +17,6 @@ Declan: I have been running test on the changes i have made, I continue to keep 
 
 Josh: I haven’t made progress yet today, I plan to continue working on the functionality of the buttons and I’m having no issues.
 
-Decon: Sick
+Decon: I haven't been able to do much on my current issues as I am dying of manflu, that is my only barrier today. There is a PR up for the issue I did yesterday, it's only one line of code.. hopefully to fix the tests failing on branch pushes
 
 Britt: I haven’t made progress either. I will be looking at tailwind CSS to make the navigation bar a bit better. So far no issues with that one!
