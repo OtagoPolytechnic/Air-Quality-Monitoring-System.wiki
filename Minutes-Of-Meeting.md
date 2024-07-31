@@ -15,8 +15,8 @@ Online stand up:
 
 Declan: I have been running test on the changes i have made, I continue to keep looking at the the work done and getting the issues i have completed, no issues
 
-Josh:
+Josh: I haven’t made progress yet today, I plan to continue working on the functionality of the buttons and I’m having no issues.
 
-Decon:
+Decon: Sick
 
-Britt:
+Britt: I haven’t made progress either. I will be looking at tailwind CSS to make the navigation bar a bit better. So far no issues with that one!
