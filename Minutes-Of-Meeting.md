@@ -9,3 +9,14 @@ Josh: I have added a today button and will look into doing the other shortcuts l
 Decon: Today I fixed the test suite issue failing in git actions. I'll start looking into the other issues this afternoon. No barriers today
 
 Britt: I have been looking on how to get the logo of polytechnic in the navbar. So far it's going great. But if someone has a good image that I can use, mine is not great quality, that would be a lot better
+
+## Wednesday 31/7/24
+Online stand up:
+
+Declan: I have been running test on the changes i have made, I continue to keep looking at the the work done and getting the issues i have completed, no issues
+
+Josh:
+
+Decon:
+
+Britt:
