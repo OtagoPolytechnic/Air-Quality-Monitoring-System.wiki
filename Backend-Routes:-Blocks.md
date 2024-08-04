@@ -11,7 +11,6 @@ model Block {
   device    Device[]
 }
 ```
-### Resource List
 - **id:** Default ID when created
 - **blockName:** Building block eg(D-block, C-block)
 - **createdAt:** When the device was created
