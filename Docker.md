@@ -1,6 +1,3 @@
-## Deploys
-- Main: http://co2-app.duckdns.org
-
 ## Update Script for existing configured VM
 For updating the deploy, cd into the repo and run this command.
 **Note, you must be in the root of the repo for the command to work.
