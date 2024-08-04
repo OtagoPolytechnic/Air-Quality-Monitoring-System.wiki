@@ -1,4 +1,4 @@
-## Project Setup <a name="setup"></a>
+## Project Setup
 To setup locally, from the project root.  
 Start Docker from the desktop and make sure you are in the backend directory.
 
@@ -25,7 +25,7 @@ npm run seed
 npm run dev
 ```
 
-## Docker cleanup
+## Docker Cleanup
 When finished with local environment, delete containers, images, volumes from docker desktop.  
 Remove `DATABASE_URL` from your `.env` to prevent any potential mishaps. Or delete your `.env`.
 
@@ -36,7 +36,7 @@ Data being uplinked to TTN from the hardware is sent every 5 minutes.
 The webhook automatically listens for those changes and returns a payload containing the data.  
 Payload is then stored in the database.
 
-## Testing <a name="testing"></a>
+## Testing
 From the project root  
 ```js
 cd backend
