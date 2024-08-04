@@ -1,11 +1,11 @@
 ## About
 This webhook is designed to parse data sent from the co2 devices.  
-When data is uploaded from the device to [The Things Network](https://au1.cloud.thethings.network/console/applications/co2-test/devices). [^1]  
+When data is uploaded from the device to [The Things Network](https://au1.cloud.thethings.network/console/applications/co2-test/devices).  
 Once data has been parsed via the webhook controller,  
 it will check if a device exists in the database, and either create one  
 or upload the newest sensor data to that devices model.
 
-[^1]: TTN login details are available on gitlabs
+**TTN login details are available on gitlabs**
 
 ## Webhook Route
 The webhook runs from `root/api/v1/integrations/webhook`  
