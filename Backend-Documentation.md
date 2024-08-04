@@ -29,13 +29,6 @@ npm run dev
 When finished with local environment, delete containers, images, volumes from docker desktop.  
 Remove `DATABASE_URL` from your `.env` to prevent any potential mishaps. Or delete your `.env`.
 
-## Webhook
-Webhook connected to the BIT [TTN](https://www.thethingsnetwork.org/) Console.  
-
-Data being uplinked to TTN from the hardware is sent every 5 minutes.    
-The webhook automatically listens for those changes and returns a payload containing the data.  
-Payload is then stored in the database.
-
 ## Testing
 From the project root  
 ```js
