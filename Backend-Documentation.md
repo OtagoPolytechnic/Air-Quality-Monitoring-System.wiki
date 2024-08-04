@@ -1,9 +1,10 @@
 ## Project Setup <a name="setup"></a>
-To setup locally, from the project root
-`cd backend`
-then run `npm install` to install the required dependencies.  
-Create your `.env` file in the root of the backend dir
-`touch .env`
+To setup locally, from the project root  
+```js
+cd backend
+npm install
+touch .env
+```
 
 ## Webhook
 Webhook connected to the BIT [TTN](https://www.thethingsnetwork.org/) Console.  
