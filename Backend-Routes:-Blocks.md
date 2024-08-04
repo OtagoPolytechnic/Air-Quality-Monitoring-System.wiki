@@ -21,10 +21,10 @@ model Block {
 - **device:** List of devices that are connected to each block
 
 ## Device Endpoints <a name="endpoints"></a>
-`GET: 'api/v1/blocks'`
-`GET: 'api/v1/blocks/{[Letter]-Block}'`
-`PUT: 'api/v1/blocks/{[Letter]-Block}'`
-`GET: 'api/v1/blocks/latest/{[Letter]-Block}'`
+`GET: 'api/v1/blocks'`  
+`GET: 'api/v1/blocks/{[Letter]-Block}'`  
+`PUT: 'api/v1/blocks/{[Letter]-Block}'`  
+`GET: 'api/v1/blocks/latest/{[Letter]-Block}'`  
 `POST: 'api/v1/blocks/createBlock'`
 
 ## Get all blocks 'api/v1/blocks' <a name="get-blocks"></a>
