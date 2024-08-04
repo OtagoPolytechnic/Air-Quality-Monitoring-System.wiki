@@ -1,9 +1,7 @@
-# Block routes
+## About
+Documentation for the Co2 Buildings(Blocks), schema, and controllers.
 
-## About <a name="about"></a>
-Documentation for the Co2 blocks(Buildings), schema, and controllers
-
-## Schema <a name="schema"></a>
+## Schema
 ```prisma
 model Block {
   id        Int      @id @default(autoincrement())
@@ -13,34 +11,38 @@ model Block {
   device    Device[]
 }
 ```
-### Resource List <a name="resource-list"></a>
+### Resource List
 - **id:** Default ID when created
 - **blockName:** Building block eg(D-block, C-block)
 - **createdAt:** When the device was created
 - **updatedAt:** When the device was last updated
 - **device:** List of devices that are connected to each block
 
-## Device Endpoints <a name="endpoints"></a>
+## Device Endpoints
 `GET: 'api/v1/blocks'`  
 `GET: 'api/v1/blocks/{[Letter]-Block}'`  
 `PUT: 'api/v1/blocks/{[Letter]-Block}'`  
 `GET: 'api/v1/blocks/latest/{[Letter]-Block}'`  
 `POST: 'api/v1/blocks/createBlock'`
 
-## Get all blocks 'api/v1/blocks' <a name="get-blocks"></a>
+## Get all blocks
+**Endpoint:** `/api/v1/blocks`  
+Returns a list of all blocks currently in the database.
+
+**EXAMPLE RETURNED JSON**
 ```json
 {
     "statusCode": 200,
     "data": [
         {
             "id": 4,
-            "blockName": "A-block",
+            "blockName": "A-Block",
             "createdAt": "2024-05-23T02:46:27.971Z",
             "updatedAt": "2024-05-23T02:46:27.971Z"
         },
         {
             "id": 3,
-            "blockName": "B-block",
+            "blockName": "B-Block",
             "createdAt": "2024-05-23T02:46:27.967Z",
             "updatedAt": "2024-05-23T02:46:27.967Z"
         }
@@ -49,7 +51,11 @@ model Block {
 }
 ```
 
-## Get all devices for a block 'api/v1/blocks/{[X]-block}' <a name="get-device-block"></a>
+## Get all devices for a block
+**Endpoint:** `/api/v1/blocks/{[Letter]-Block}`  
+Returns a list of all devices related to a block.
+
+**EXAMPLE RETURNED JSON**
 ```json
 {
     "statusCode": 200,
@@ -74,17 +80,22 @@ model Block {
 }
 ```
 
-## Update Block name 'api/v1/blocks/{[X]-block}' <a name="update-blockName"></a>
+## Update Block name
+**Endpoint:** `api/v1/blocks/{[Letter]-block}`  
+Updates a Blocks name  
+
+**EXAMPLE UPDATE**
+
 Body Message:  
 ```json
-"room_number": "D206"
+"blockName": "D-Block"
 ```
 
 Controller will check if the block name being updated is correct
 ```json
 {
     "statusCode": 404,
-    "message": "0-block not found on the server"
+    "message": "0-Block not found on the server"
 }
 ```
 
@@ -111,9 +122,8 @@ Block names cannot start with a space
     "message": "Block name cannot start with a space"
 }
 ```
-Blocks must also follow an Uppercase letter -block format
-`D-block`
 
+Blocks must also follow an Uppercase letter -Block format
 ```json
 {
     "statusCode": 400,
@@ -135,8 +145,13 @@ Successfully updating a block will return the following
 }
 ```
 
+## Get all recent sensor information in a block
+**Endpoint:** `/api/v1/blocks/latest/{[X]-Block}`  
+Returns a list of all devices from the selected block-  
+and shows each devices last updated sensor information.
 
-## Get all recent sensor information in a block 'api/v1/blocks/latest/{[X]-block}' <a name="block-sensors"></a>
+
+**EXAMPLE RETURNED JSON**
 ```json
 {
     "statusCode": 200,
@@ -173,7 +188,11 @@ Successfully updating a block will return the following
 }
 ```
 
-## Create a new block 'api/v1/blocks/createBlock' <a name="create-block"></a>
+## Create a new block
+**Endpoint:** `/api/v1/blocks/createBlock`  
+Creates a new block in the database.
+
+**EXAMPLE CREATE BLOCK**
 
 Creating will check if a name has been passed through
 ```json
@@ -191,13 +210,13 @@ Block names cannot start with a space
 }
 ```
 
-Blocks must follow a Uppercase letter -block format
+Blocks must follow a Uppercase letter -Block format
 `D-block`
 
 ```json
 {
     "statusCode": 400,
-    "message": "Block name must be in the format [Uppercase Letter]-block"
+    "message": "Block name must be in the format [Uppercase Letter]-Block"
 }
 ```
 
