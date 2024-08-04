@@ -1,39 +1,23 @@
 ## About
-This webhook is designed to parse data sent from the co2 devices.  
-When data is uploaded from the device to [The Things Network](https://au1.cloud.thethings.network/console/applications/co2-test/devices).  
-Once data has been parsed via the webhook controller,  
-it will check if a device exists in the database, and either create one  
-or upload the newest sensor data to that devices model.
+This webhook is designed to handle and process data sent from CO2 devices.
+
+When data is uploaded from a device to [The Things Network](https://au1.cloud.thethings.network/console/applications/co2-test/devices), the webhook controller parses the incoming data. It then performs the following steps:
+
+- Device Lookup:  
+The webhook checks if the device already exists in the database.
+- Device Handling:  
+If the device does not exist, it is created in the database.  
+If the device does exist, the webhook updates the device's model with the latest sensor data.
 
 **TTN login details are available on gitlabs**
 
 ## Webhook Route
-The webhook runs from `root/api/v1/integrations/webhook`  
-If the webhook route in app.js is changed, the endpoint on
-[The Things Network Webhook](https://au1.cloud.thethings.network/console/applications/co2-test/integrations/webhooks) must be changed to match  
-the new route, else no data will be pushed into the db. 
+The webhook operates at the endpoint root/api/v1/integrations/webhook.
 
+If the route for the webhook is modified in app.js, it is crucial to update the corresponding endpoint in [The Things Network Webhook](https://au1.cloud.thethings.network/console/applications/co2-test/integrations/webhooks) to match the new route.
 
-## Testing
-From the project root  
-`cd backend`  
-Make sure packages are installed `npm install`  
-run `npm test` | `npm run test` to run the jest test suite
+![image](https://github.com/user-attachments/assets/8ae767c5-e31f-471d-815e-92092e92b9b7)
 
-## Babelrc <a name="babel-rc"></a>
-Jest testing uses the Babel module plugin to allow ES6 imports via the .babelrc file  
-inside the root of the backend dir
-
-```js
-{
-    "env": {
-      "test": {
-        "plugins": ["@babel/plugin-transform-modules-commonjs"]
-      }
-    }
-  }
-  
-```
 
 ### Test example
 ```js
