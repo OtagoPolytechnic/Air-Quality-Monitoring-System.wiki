@@ -1,30 +1,16 @@
-## Table of Contents
-
-## 
-- [About](#about)
-- [Deployment](#webhook-deployment)
-- [Setup](#setup)
-    + [ENV File](#env)
-- [Dependencies](#dependencies)
-    + [Dev-Dependencies](#dev-dependencies)
-- [Testing](#testing)
-- [Commands](#commands)
-    + [Frontend Commands](#frontend-commands)
-
-
-## About <a name="about"></a>
+## About
 The frontend is how the CO<sub>2</sub> site looks. This new site is based off the old site [Carbon](https://carbon.op-bit.nz). Our goal is to recreate the site from scratch using industry standard tools but keep the feel and use of the old Carbon site. For this we are using Vite instead of PHP.
 
-## Deployment <a name="webhook-deployment"></a>
+## Deployment
 The frontend is not currently deployed on any server but local host.
 
-## Project Setup <a name="setup"></a>
+## Project Setup
 To set up the site locally you will need to change from the root to frontend using the command `cd frontend`. Once in the frontend folder you will need to install the dependencies by running `npm install` or `npm i` for short. Once all the depnedances are installed you can run the site locally by running `npm run dev`.
 
-### ENV File Setup <a name="env"></a>
+### ENV File Setup
 In the frontend folder where the package.json and the REAME.md files are located you will need to create a file called `.env` and put in the following line `VITE_BACKEND_API_KEY='http://co2-api.duckdns.org'` 
 
-## Dependency List <a name="dependencies"></a>
+## Dependency List
 [React](https://react.dev)
 
 [React-Dom](https://www.npmjs.com/package/react-dom)
@@ -50,12 +36,12 @@ In the frontend folder where the package.json and the REAME.md files are located
 
 [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Testing <a name="testing"></a>
+## Testing
 To run the tests, you will need to make sure you are in the frontend folder if you are not then run the command `cd frontend`. Once in the frontend you will need to run `npm run test` to run all the local tests.
 
-## Commands <a name="commands"></a>
+## Commands
 
-### Frontend Commands <a name="frontend-commands"></a>
+### Frontend Commands
 
 ```
 npm install prettier commitizen cz-conventional-changelog pretty-quick --save-dev
