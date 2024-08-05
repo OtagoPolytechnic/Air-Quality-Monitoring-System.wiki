@@ -32,3 +32,14 @@ Josh: Finished my work. I am needing to figure out how the month option is to wo
 Decon: Finished my first issue of the GitHub actions. I am going to work on my next issue of moving the documentation and tiding it up. No issues.
 
 Britt: Added the logo to the navbar. I am needing to do do some styling and looking into Cyprus and going over the project as well. No issues.
+
+### Monday 5/8/24
+In person and online stand up:
+
+Declan: I have done my work. Currently doing reviews and checking to see why our site is down. no issues.
+
+Josh: I have my pull request up ready for review and will start on reviews today. I am having no issues
+
+Decon: I have done my work. I need to format the documentation and do the reviews. No issues
+
+Britt: I have done my work. Just need to do the reviews. I need help in doing reviews.
