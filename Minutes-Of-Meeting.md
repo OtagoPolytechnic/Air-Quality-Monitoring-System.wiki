@@ -43,3 +43,15 @@ Josh: I have my pull request up ready for review and will start on reviews today
 Decon: I have done my work. I need to format the documentation and do the reviews. No issues
 
 Britt: I have done my work. Just need to do the reviews. I need help in doing reviews.
+
+### Tuesday 6/8/24
+
+Online stand up:
+
+Declan: I have done some reviews, I am completing the rest of the reviews, no issues
+
+Josh: I will do some reviews today. I am having no issues.
+
+Decon: I will do code reviews for everyone this afternoon. Nothing else to report
+
+Britt: I did some reviews, no issues thus far
