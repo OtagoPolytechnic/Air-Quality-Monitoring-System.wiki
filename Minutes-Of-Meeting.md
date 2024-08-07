@@ -55,3 +55,14 @@ Josh: I will do some reviews today. I am having no issues.
 Decon: I will do code reviews for everyone this afternoon. Nothing else to report
 
 Britt: I did some reviews, no issues thus far
+
+### Wednesday 7/8/24
+Online stand up:
+
+Declan: I have completed my reviews now I need to make my adjustments to my work. No issues
+
+Josh:
+
+Decon: I've done my reviews and left comments, nothing else
+
+Britt: I’m going to finish my reviews today, and see if I need to make adjustments. No issues at this point
