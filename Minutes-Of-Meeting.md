@@ -61,8 +61,19 @@ Online stand up:
 
 Declan: I have completed my reviews now I need to make my adjustments to my work. No issues
 
-Josh:
+Josh: none
 
 Decon: I've done my reviews and left comments, nothing else
 
 Britt: I’m going to finish my reviews today, and see if I need to make adjustments. No issues at this point
+
+### Thursday 8/8/24
+In person stand up:
+
+Declan: Finished my reviews, needing to make the changed that were given to me. No issues
+
+Josh: Done reviews, doing the changes that are needing to be done. Issue is getting the changes to work
+
+Decon: Done all of the reviews, making some changes. No Issues
+
+Britt: Done reviews, no changes needed looking into cypress. No issues just needing to look at cypress is all.
