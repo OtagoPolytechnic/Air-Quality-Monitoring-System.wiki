@@ -77,3 +77,25 @@ Josh: Done reviews, doing the changes that are needing to be done. Issue is gett
 Decon: Done all of the reviews, making some changes. No Issues
 
 Britt: Done reviews, no changes needed looking into cypress. No issues just needing to look at cypress is all.
+
+### Wednesday 14/8/24
+Online stand up
+
+Declan: I am working my issues, I plan to get it done. No issues
+
+Josh: I haven’t started my issues yet, I plan to start today and I’ve had no issues so far.
+
+Decon: Still currently researching possible solutions for admin setup, no barriers yet
+
+Britt: I am working on my issues, which are removing the text and implementing the loading spinner. So far no barriers
+
+### Thursday 15/8/24
+In person stand up
+
+Declan: I have found some thing I need to do. I plan to get access to the azure portal to the VMs. No issues
+
+Josh: I have had trouble with the websocket. I plan to continue to do my work. No issues
+
+Decon: Still research having more options than thought. No issues 
+
+Britt: Removed text and changed the size. Doing the loading. No issues
