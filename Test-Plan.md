@@ -1,15 +1,16 @@
 # Test Plan
 e2e testing with all components
 ## Cypress tests =
-* Expand on tests already there.
 * Login and register tests when implemented.
 * Error handling tests.
+* Make the week and month test if there is 7 days and 30 days shown.
+* Once more groups are added test the routing for them.
 
 ## Component tests =
 testing for only one part of app
-* Expand on tests already there.
 * Test when the Web Socket activates the data changes and is rendered.
 * Test the sensor history buttons and forum including error handling.
+* Room page testing updating when web-socket is pinged.
 * Application needs to be loaded within 2 seconds.
 * Error handling when tests fail.
 
