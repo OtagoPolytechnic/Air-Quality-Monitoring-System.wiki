@@ -99,3 +99,14 @@ Josh: I have had trouble with the websocket. I plan to continue to do my work. N
 Decon: Still research having more options than thought. No issues 
 
 Britt: Removed text and changed the size. Doing the loading. No issues
+
+### Monday 19/8/24
+In person stand up
+
+Declan: I have done two of my issues. I will move my third issue to the next sprint and do my reviews as well. No issues.
+
+Josh: I am very close to finishing. I need to figure out one test out is I can I will more on and start reviews. No issues.
+
+Decon: Done issues. Doing some tiding up. No issues
+
+Britt: Done all my issues. Going to do my reviews. No issues
