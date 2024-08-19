@@ -1,6 +1,6 @@
 # Adding new SSL certificates to IoTData (Carbon & CO<sub>2</sub> Website)
 
-1. Connect to the main IoT Data VM at 40.126.248.12 (there is a backup and a test VM as well, Backup IP: 4.147.153.50, Test VM IP: 4.236.191.81)
+1. Connect to the main IoT Data VM at 4.147.153.50
 2. Copy the new .crt and .key files onto the machine (Use WinSCP)
 ![image](https://github.com/user-attachments/assets/6c5802d0-8c9d-4d94-8670-db663ccc282b)
 ![image](https://github.com/user-attachments/assets/f43f9c52-c8f1-42bb-80a2-758696ae1600)
