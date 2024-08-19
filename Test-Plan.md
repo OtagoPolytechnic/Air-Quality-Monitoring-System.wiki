@@ -1,11 +1,13 @@
 # Test Plan
 e2e testing with all components
 ## Cypress tests =
+* Expand on tests already there.
 * Login and register tests when implemented.
 * Error handling tests.
 
 ## Component tests =
 testing for only one part of app
+* Expand on tests already there.
 * Test when the Web Socket activates the data changes and is rendered.
 * Test the sensor history buttons and forum including error handling.
 * Application needs to be loaded within 2 seconds.
