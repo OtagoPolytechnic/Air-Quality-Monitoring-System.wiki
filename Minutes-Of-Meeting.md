@@ -116,7 +116,7 @@ Online stand up
 
 Declan: I have completed my reviews. Just waiting on some more information from rob to change to port 443 from port 80. no issues
 
-Josh: 
+Josh: I have a couple reviews still to do, I will finish those reviews and I have no barriers.
 
 Decon: I've pushed my code into staging, and done some reviews. Still need to finish those off. No barriers
 
