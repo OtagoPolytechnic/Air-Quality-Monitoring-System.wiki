@@ -110,3 +110,14 @@ Josh: I am very close to finishing. I need to figure out one test out is I can I
 Decon: Done issues. Doing some tiding up. No issues
 
 Britt: Done all my issues. Going to do my reviews. No issues
+
+### Tuesday 20/8/24
+Online stand up
+
+Declan: I have completed my reviews. Just waiting on some more information from rob to change to port 443 from port 80. no issues
+
+Josh: 
+
+Decon: I've pushed my code into staging, and done some reviews. Still need to finish those off. No barriers
+
+Britt: I completed my reviews! I’m going to write more tests in our testplan. No barriers!
