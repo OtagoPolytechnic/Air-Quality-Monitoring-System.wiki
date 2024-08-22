@@ -13,6 +13,7 @@ testing for only one part of app
 * Room page testing updating when web-socket is pinged.
 * Application needs to be loaded within 2 seconds.
 * Error handling when tests fail.
+* Fix RoomPage.test.jsx as its has a react is not defined error now.
 
 ## User tests
 * Give the application to the user and observe and analyze their behavior to improve application.
