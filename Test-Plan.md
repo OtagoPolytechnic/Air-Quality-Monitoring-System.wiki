@@ -13,7 +13,7 @@ testing for only one part of app
 * Room page testing updating when web-socket is pinged.
 * Application needs to be loaded within 2 seconds.
 * Error handling when tests fail.
-* Fix RoomPage.test.jsx as its has a react is not defined error now.
+* Fix RoomPage.test.jsx to test the pages functionality.
 ["@babel/preset-react", {"runtime": "automatic"}]
 
 ## User tests
