@@ -14,6 +14,7 @@ testing for only one part of app
 * Application needs to be loaded within 2 seconds.
 * Error handling when tests fail.
 * Fix RoomPage.test.jsx as its has a react is not defined error now.
+["@babel/preset-react", {"runtime": "automatic"}]
 
 ## User tests
 * Give the application to the user and observe and analyze their behavior to improve application.
