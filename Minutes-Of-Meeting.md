@@ -121,3 +121,14 @@ Josh: I have a couple reviews still to do, I will finish those reviews and I hav
 Decon: I've pushed my code into staging, and done some reviews. Still need to finish those off. No barriers
 
 Britt: I completed my reviews! I’m going to write more tests in our testplan. No barriers!
+
+### Thursday 22/8/24
+In person stand up
+
+Declan: Done my reviews, waiting on one more review on my branch before pushing to staging and waiting to see if port 443 is open and ready for use. No issues
+
+Josh: I am to pushed my work to staging. No issues
+
+Decon: Finishing my review. Pushed my work to staging. No issues
+
+Britt: All reviews are done. I need to fix a merge conflict. Issue is I don't know how to resolve a merge conflict.
