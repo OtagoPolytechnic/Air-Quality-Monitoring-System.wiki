@@ -45,7 +45,6 @@ Decon: I have done my work. I need to format the documentation and do the review
 Britt: I have done my work. Just need to do the reviews. I need help in doing reviews.
 
 ### Tuesday 6/8/24
-
 Online stand up:
 
 Declan: I have done some reviews, I am completing the rest of the reviews, no issues
@@ -132,3 +131,48 @@ Josh: I am to pushed my work to staging. No issues
 Decon: Finishing my review. Pushed my work to staging. No issues
 
 Britt: All reviews are done. I need to fix a merge conflict. Issue is I don't know how to resolve a merge conflict.
+
+## Sprint 3
+### Tuesday 27/8/24
+Online stand up
+
+Declan: I am working on getting the location correct. no issues
+
+Josh: I haven’t made progress today as I’m working on an assignment. No issues.
+
+Decon: Planning on how I'm doing my issues, no Studio barriers at this point
+
+Britt: N/A
+
+### Wednesday 28/8/24
+Online stand up
+
+Declan: I have not made too much progress. I plan to do more work later today. No issues
+
+Josh: N/A
+
+Decon: I've started working on the navbar color-scheme Ignore the Login button as it's just there for positioning no barriers
+
+Britt: I've not done anything today for studio, planning on doing it this afternoon, no issues at this moment
+
+### Thursday 29/8/24
+Online stand up
+
+Declan: Changing the volumes. I need to finish setting up the site so that it is ready to go live and is functional. no issues
+
+Josh: Currently working on the tests. Need to get GitHub actions working. No issues
+
+Decon: Updated navbar and working on screen reading. No issues
+
+Britt: Working on login page,. I an issue getting the routing for the login page to work.
+
+### Monday 2/9/24
+Online and in person stand up
+
+Declan: I need to get port 443 working then I will be finished. No issues
+
+Josh: I’m currently working on finishing the roomPage tests I should get this done today. No barriers
+
+Decon: Navbar and font is done. just waiting to implement the websocket update. No issues
+
+Britt: Finished 2 issues. Need to do the gauge update design. No issues.
