@@ -143,7 +143,7 @@ Josh: I haven’t made progress today as I’m working on an assignment. No issu
 
 Decon: Planning on how I'm doing my issues, no Studio barriers at this point
 
-Britt: N/A
+Britt: I worked on the login page, I'm still figuring out how to navigate to the login page. Other than that I have no issues
 
 ### Wednesday 28/8/24
 Online stand up
@@ -165,7 +165,7 @@ Josh: Currently working on the tests. Need to get GitHub actions working. No iss
 
 Decon: Updated navbar and working on screen reading. No issues
 
-Britt: Working on login page,. I an issue getting the routing for the login page to work.
+Britt: Working on login page. I am getting the routing for the login page to work.
 
 ### Monday 2/9/24
 Online and in person stand up
