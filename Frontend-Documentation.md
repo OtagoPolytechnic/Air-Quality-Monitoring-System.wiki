@@ -8,7 +8,7 @@ The frontend is not currently deployed on any server but local host.
 To set up the site locally you will need to change from the root to frontend using the command `cd frontend`. Once in the frontend folder you will need to install the dependencies by running `npm install` or `npm i` for short. Once all the depnedances are installed you can run the site locally by running `npm run dev`.
 
 ### ENV File Setup
-In the frontend folder where the package.json and the REAME.md files are located you will need to create a file called `.env` and put in the following line `VITE_BACKEND_API_KEY='http://co2-api.duckdns.org'` 
+In the frontend folder where the package.json and the REAME.md files are located you will need to create a file called `.env` and put in the following line `VITE_BACKEND_API_KEY='http://co2-app.op-bit.nz'` 
 
 ## Dependency List
 [React](https://react.dev)
