@@ -7,7 +7,7 @@ Declan: I have been looking into the deployment infrastructure that has been don
 
 Josh: I have added a today button and will look into doing the other shortcuts later today. I have no barriers.
 
-Decon: Today I fixed the test suite issue failing in git actions. I'll start looking into the other issues this afternoon. No barriers today
+Deacon: Today I fixed the test suite issue failing in git actions. I'll start looking into the other issues this afternoon. No barriers today
 
 Britt: I have been looking on how to get the logo of polytechnic in the navbar. So far it's going great. But if someone has a good image that I can use, mine is not great quality, that would be a lot better
 
@@ -18,7 +18,7 @@ Declan: I have been running test on the changes i have made, I continue to keep 
 
 Josh: I haven’t made progress yet today, I plan to continue working on the functionality of the buttons and I’m having no issues.
 
-Decon: I haven't been able to do much on my current issues as I am dying of manflu, that is my only barrier today. There is a PR up for the issue I did yesterday, it's only one line of code.. hopefully to fix the tests failing on branch pushes
+Deacon: I haven't been able to do much on my current issues as I am dying of manflu, that is my only barrier today. There is a PR up for the issue I did yesterday, it's only one line of code.. hopefully to fix the tests failing on branch pushes
 
 Britt: I haven’t made progress either. I will be looking at tailwind CSS to make the navigation bar a bit better. So far no issues with that one!
 
@@ -29,7 +29,7 @@ Declan: I have removed the volumes and have updated the script for Prisma migrat
 
 Josh: Finished my work. I am needing to figure out how the month option is to work. No issues
 
-Decon: Finished my first issue of the GitHub actions. I am going to work on my next issue of moving the documentation and tiding it up. No issues.
+Deacon: Finished my first issue of the GitHub actions. I am going to work on my next issue of moving the documentation and tiding it up. No issues.
 
 Britt: Added the logo to the navbar. I am needing to do do some styling and looking into Cyprus and going over the project as well. No issues.
 
@@ -40,7 +40,7 @@ Declan: I have done my work. Currently doing reviews and checking to see why our
 
 Josh: I have my pull request up ready for review and will start on reviews today. I am having no issues
 
-Decon: I have done my work. I need to format the documentation and do the reviews. No issues
+Deacon: I have done my work. I need to format the documentation and do the reviews. No issues
 
 Britt: I have done my work. Just need to do the reviews. I need help in doing reviews.
 
@@ -51,7 +51,7 @@ Declan: I have done some reviews, I am completing the rest of the reviews, no is
 
 Josh: I will do some reviews today. I am having no issues.
 
-Decon: I will do code reviews for everyone this afternoon. Nothing else to report
+Deacon: I will do code reviews for everyone this afternoon. Nothing else to report
 
 Britt: I did some reviews, no issues thus far
 
@@ -62,7 +62,7 @@ Declan: I have completed my reviews now I need to make my adjustments to my work
 
 Josh: none
 
-Decon: I've done my reviews and left comments, nothing else
+Deacon: I've done my reviews and left comments, nothing else
 
 Britt: I’m going to finish my reviews today, and see if I need to make adjustments. No issues at this point
 
@@ -73,7 +73,7 @@ Declan: Finished my reviews, needing to make the changed that were given to me. 
 
 Josh: Done reviews, doing the changes that are needing to be done. Issue is getting the changes to work
 
-Decon: Done all of the reviews, making some changes. No Issues
+Deacon: Done all of the reviews, making some changes. No Issues
 
 Britt: Done reviews, no changes needed looking into cypress. No issues just needing to look at cypress is all.
 
@@ -85,7 +85,7 @@ Declan: I am working my issues, I plan to get it done. No issues
 
 Josh: I haven’t started my issues yet, I plan to start today and I’ve had no issues so far.
 
-Decon: Still currently researching possible solutions for admin setup, no barriers yet
+Deacon: Still currently researching possible solutions for admin setup, no barriers yet
 
 Britt: I am working on my issues, which are removing the text and implementing the loading spinner. So far no barriers
 
@@ -96,7 +96,7 @@ Declan: I have found some thing I need to do. I plan to get access to the azure 
 
 Josh: I have had trouble with the websocket. I plan to continue to do my work. No issues
 
-Decon: Still research having more options than thought. No issues 
+Deacon: Still research having more options than thought. No issues 
 
 Britt: Removed text and changed the size. Doing the loading. No issues
 
@@ -107,7 +107,7 @@ Declan: I have done two of my issues. I will move my third issue to the next spr
 
 Josh: I am very close to finishing. I need to figure out one test out is I can I will more on and start reviews. No issues.
 
-Decon: Done issues. Doing some tiding up. No issues
+Deacon: Done issues. Doing some tiding up. No issues
 
 Britt: Done all my issues. Going to do my reviews. No issues
 
@@ -118,18 +118,18 @@ Declan: I have completed my reviews. Just waiting on some more information from 
 
 Josh: I have a couple reviews still to do, I will finish those reviews and I have no barriers.
 
-Decon: I've pushed my code into staging, and done some reviews. Still need to finish those off. No barriers
+Deacon: I've pushed my code into staging, and done some reviews. Still need to finish those off. No barriers
 
 Britt: I completed my reviews! I’m going to write more tests in our testplan. No barriers!
 
 ### Thursday 22/8/24
 In person stand up
 
-Declan: Done my reviews, waiting on one more review on my branch before pushing to staging and waiting to see if port 443 is open and ready for use. No issues
+Deaclan: Done my reviews, waiting on one more review on my branch before pushing to staging and waiting to see if port 443 is open and ready for use. No issues
 
 Josh: I am to pushed my work to staging. No issues
 
-Decon: Finishing my review. Pushed my work to staging. No issues
+Deacon: Finishing my review. Pushed my work to staging. No issues
 
 Britt: All reviews are done. I need to fix a merge conflict. Issue is I don't know how to resolve a merge conflict.
 
@@ -141,7 +141,7 @@ Declan: I am working on getting the location correct. no issues
 
 Josh: I haven’t made progress today as I’m working on an assignment. No issues.
 
-Decon: Planning on how I'm doing my issues, no Studio barriers at this point
+Deacon: Planning on how I'm doing my issues, no Studio barriers at this point
 
 Britt: I worked on the login page, I'm still figuring out how to navigate to the login page. Other than that I have no issues
 
@@ -152,7 +152,7 @@ Declan: I have not made too much progress. I plan to do more work later today. N
 
 Josh: N/A
 
-Decon: I've started working on the navbar color-scheme Ignore the Login button as it's just there for positioning no barriers
+Decaon: I've started working on the navbar color-scheme Ignore the Login button as it's just there for positioning no barriers
 
 Britt: I've not done anything today for studio, planning on doing it this afternoon, no issues at this moment
 
@@ -163,7 +163,7 @@ Declan: Changing the volumes. I need to finish setting up the site so that it is
 
 Josh: Currently working on the tests. Need to get GitHub actions working. No issues
 
-Decon: Updated navbar and working on screen reading. No issues
+Deacon: Updated navbar and working on screen reading. No issues
 
 Britt: Working on login page. I am getting the routing for the login page to work.
 
@@ -174,6 +174,52 @@ Declan: I need to get port 443 working then I will be finished. No issues
 
 Josh: I’m currently working on finishing the roomPage tests I should get this done today. No barriers
 
-Decon: Navbar and font is done. just waiting to implement the websocket update. No issues
+Deacon: Navbar and font is done. just waiting to implement the websocket update. No issues
 
 Britt: Finished 2 issues. Need to do the gauge update design. No issues.
+
+### Tuesday 3/9/24
+Online stand up 
+
+Declan: I am still working on getting the site secure. Just having trouble getting it to work with docker.
+
+Josh: N/A
+
+Deacon: I've done a review and requested some minor changes for Britts issue, mine is still ready. Screen reader stuff will take a another sprint, with changing to a lot more semantic html and adding aria labels etc. Can't see anything else to review at the moment as still drafts. no issues
+
+Britt: I’ve not made any progress, still debating on what to do with the gauges. Will do the changes that Deacon requested later today!
+
+## Sprint 4
+### Tuesday 10/9/24
+Online Stand up
+
+Declan: I have not started yet (sick) but will start soon. No issues.
+
+Josh: I haven’t started yet. But plan to sometime today. No issues.
+
+Deacon: Have not started yet, no issues
+
+Britt: finished update sensor charts, only thing I need to do is make a pull request! No issues
+
+### Wednesday 11/9/24
+Online stand up
+
+Declan: I am starting on getting the testing environment set up as well as looking at getting the routing working as well. No issues so far.
+
+Josh: N/A 
+
+Deacon: Creating the admin routing, and rendering logout/dashboard if you are logged in
+no Issues.
+
+Britt: Do I make a pull request to testing or to staging? I wasn’t sure but I thought testing? If I know that information I will make the pull request and I will not have any issues!
+
+### Thursday 12/9/24
+In person stand up
+
+Declan: Still working on the testing environment. I have it working to a point but looking into other ways to get it to work. My only issues is getting the testing environment to work.
+
+Josh: Working n the error handling and getting the GitHub actions working. Trying to figure out docker and getting it to work.
+
+Deacon: started working on account privilege got it to working 90% sure, adjusting login checking for admin privilege. working on requesting new people. No Issues
+
+Britt: I am doing reviews. I might add a new device to the things network (TTN). Issues is that I don't know how to add a new device to TTN. Ready for my work to be reviewed.
