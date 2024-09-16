@@ -223,3 +223,25 @@ Josh: Working n the error handling and getting the GitHub actions working. Tryin
 Deacon: started working on account privilege got it to working 90% sure, adjusting login checking for admin privilege. working on requesting new people. No Issues
 
 Britt: I am doing reviews. I might add a new device to the things network (TTN). Issues is that I don't know how to add a new device to TTN. Ready for my work to be reviewed.
+
+### Friday 13/9/24
+Online Stand up
+
+Declan: I have gotten the testing sit up and secure. I plan to get the data showing on the site and fix the 404 error once it reloads. My only issue it getting the data showing on the testing site.
+
+Josh: I'm still working on the error handling test, will hopefully finish it tonight and no barriers
+
+Deacon: sorry for late reply, still working on the user privs, have done a review, no issues
+
+Britt: I finished the form to add a device, will make a pull request, so it is ready for review! No barriers
+
+### Monday 16/9/24
+In person and online stand up
+
+Declan: I have finished the testing environment. I will work on getting the 404 error removed when refreshing the page. Finding how to resolve the issues is my only issues.
+
+Josh: I have finished the 2 components and put them up for review. Getting the GitHub actions working. No issues.
+
+Deacon: Morning, I'm working from home today, I've put my PR up for review, no issues.
+
+Britt: Need to do some small work on my pull request. Need to do my reviews. No Issues.
