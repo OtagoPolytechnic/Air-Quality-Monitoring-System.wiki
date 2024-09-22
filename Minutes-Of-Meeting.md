@@ -245,3 +245,27 @@ Josh: I have finished the 2 components and put them up for review. Getting the G
 Deacon: Morning, I'm working from home today, I've put my PR up for review, no issues.
 
 Britt: Need to do some small work on my pull request. Need to do my reviews. No Issues.
+
+### Wednesday 18/9/24
+Online stand up
+
+Declan: I have done my reviews and still working on figuring out why we get a 404 error when we refresh the page. The 404 error is my only issue
+
+Josh: N/A
+
+Deacon: Think I've finished all reviews possible. No issues
+
+Britt: I have done all the reviews that I am able to review. No issues!
+
+### Thursday 19/9/24
+In person stand up
+
+Declan: I need to do some reviews. Also I plan to find the 404 error we get. So far the 404 error is my only issue
+
+Josh: Done all reviews. Seeing if I can get the GitHub actions working. Only issue is the GitHub actions
+
+Deacon: Think I've finished all reviews possible. No issues
+
+Britt: I have done all the reviews that I am able to review. No issues!
+
+## Sprint 5
