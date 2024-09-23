@@ -9,12 +9,9 @@ e2e testing with all components
 ## Component tests =
 testing for only one part of app
 * Test when the Web Socket activates the data changes and is rendered.
-* Test the sensor history buttons and forum including error handling.
+* Test the sensor history buttons and forum.
 * Room page testing updating when web-socket is pinged.
 * Application needs to be loaded within 2 seconds.
-* Error handling when tests fail.
-* Fix RoomPage.test.jsx to test the pages functionality.
-["@babel/preset-react", {"runtime": "automatic"}]
 
 ## User tests
 * Give the application to the user and observe and analyze their behavior to improve application.
