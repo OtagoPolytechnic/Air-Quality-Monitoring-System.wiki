@@ -269,3 +269,36 @@ Deacon: Think I've finished all reviews possible. No issues
 Britt: I have done all the reviews that I am able to review. No issues!
 
 ## Sprint 5
+### Tuesday 24/9/24
+Online stand up 
+
+Declan: I have not started my work for this sprint. I plan to get work in staging to work and then push it to main and have the work go live to the site. No issues
+
+Josh: I have not started my work yet. I plan to start later tonight. No issues at this moment.
+
+Deacon: Have not started yet, no issues
+
+Britt: I’m working on adjusting the style of the renaming sensors form, no issues so far!
+
+### Wednesday 25/9/24
+Online stand up
+
+Declan: I am still the same as yesterday but plan on starting it today. No issues
+
+Josh: N/A
+
+Deacon: Oops sorry, message didn't send. Been too focused on mobile/special topic, so I still have not started, no issues though.
+Also just sent it to the wrong chat. 0/10
+
+Britt: Still working on adjusting the style of the renaming sensors form. No barriers as of right now!
+
+### Thursday 26/9/24
+In Person stand up
+
+Declan: I have gotten the changes form last sprint up on the live site. Plan to start this weeks sprints work. No Issues
+
+Josh: Planning to set up the seeding to work with GitHub. I haven't started. No issues
+
+Deacon: Planning this sprint. No Issues
+
+Britt: Doing the rename sensor. Plan on finishing it today. No issues.
