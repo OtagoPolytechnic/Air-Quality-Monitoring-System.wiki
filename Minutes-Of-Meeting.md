@@ -302,3 +302,14 @@ Josh: Planning to set up the seeding to work with GitHub. I haven't started. No 
 Deacon: Planning this sprint. No Issues
 
 Britt: Doing the rename sensor. Plan on finishing it today. No issues.
+
+### Monday 14/10/24
+In person stand up
+
+Declan: I will have completed all my work to be reviewed by Tuesday. No issues.
+
+Josh: Mainly finished, I need to do one more thing which is the end-to-end load time tests done. No Issues
+
+Deacon: I think I have finished. I have gotten it so that you can add and click on the blocks to display the sensors. No issues
+
+Britt: I have finished 2 issues. Finishing changing the time to New Zealand time. No issues
