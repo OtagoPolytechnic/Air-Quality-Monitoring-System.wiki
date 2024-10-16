@@ -1,13 +1,3 @@
-## Update Script for existing configured VM
-For updating the deploy, cd into the repo and run this command.
-**Note, you must be in the root of the repo for the command to work.
-```
-bash update_co2.sh
-```
-
-The script will stop docker, remove the existing images, stash any existing changes and checkout to the staging branch and pull any changes, before it rebuilds and deploys the project.
-The script will say at the end if it's successful or not.
-
 ### Making Changes to the DB
 Once all docker containers are up and running, run this command.
 ```
