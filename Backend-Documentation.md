@@ -25,6 +25,24 @@ npm run seed
 npm run dev
 ```
 
+From here, move into the frontend directory
+```js
+cd ../frontend
+npm install
+touch .env
+```
+
+Add the following to your frontend .env
+```js
+VITE_BACKEND_API_KEY='http://localhost:3000'
+```
+
+then run
+```js
+npm run dev
+```
+
+
 ## Docker Cleanup
 When finished with local environment, delete containers, images, volumes from docker desktop.  
 Remove `DATABASE_URL` from your `.env` to prevent any potential mishaps. Or delete your `.env`.
