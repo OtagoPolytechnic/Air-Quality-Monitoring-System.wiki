@@ -313,3 +313,37 @@ Josh: Mainly finished, I need to do one more thing which is the end-to-end load 
 Deacon: I think I have finished. I have gotten it so that you can add and click on the blocks to display the sensors. No issues
 
 Britt: I have finished 2 issues. Finishing changing the time to New Zealand time. No issues
+
+### Wednesday 15/10/24
+Online stand up
+
+Declan: 
+
+Josh: 
+
+Deacon: 
+
+Britt: 
+
+### Thursday 17/10/24
+In person and online standup
+
+Declan: 
+
+Josh: 
+
+Deacon: 
+
+Britt: 
+
+## Sprint 6
+### Thursday 24/10/24
+In person stand up
+
+Declan: 
+
+Josh: 
+
+Deacon: 
+
+Britt: 
