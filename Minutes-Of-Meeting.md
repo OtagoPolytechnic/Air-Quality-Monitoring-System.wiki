@@ -314,36 +314,36 @@ Deacon: I think I have finished. I have gotten it so that you can add and click 
 
 Britt: I have finished 2 issues. Finishing changing the time to New Zealand time. No issues
 
-### Wednesday 15/10/24
+### Wednesday 16/10/24
 Online stand up
 
-Declan: 
+Declan: I have done the KeyPass and database backup but need to finish the documentation. No issues
 
-Josh: 
+Josh: Sorry for late reply I haven’t made progress today, I’ll finish my reviews tomorrow. No issues.
 
-Deacon: 
+Deacon: Also sorry, my code is ready for review, it's rather large, due to how much was required to get it working. I'll start reviewing others code tomorrow
 
-Britt: 
+Britt: I finished all my issues, starting on reviews! No barriers!
 
 ### Thursday 17/10/24
 In person and online standup
 
-Declan: 
+Declan: I am finishing my work. I plan to complete my reviews. No Issues.
 
-Josh: 
+Josh: Hey, team, I won't be able to make it to class in person today as I am sick. I have made my pull requests available for review. I am working on my reviews today, and there are no issues
 
-Deacon: 
+Deacon: My code is ready for review, it's rather large, due to how much was required to get it working. I'll start reviewing others code tomorrow
 
-Britt: 
+Britt: I finished all my issues, starting on reviews! No barriers!
 
 ## Sprint 6
 ### Thursday 24/10/24
 In person stand up
 
-Declan: 
+Declan: I have made a start on my issues. No Issues
 
-Josh: 
+Josh: looking into login and logout testing on cypress but need the firebase admin sdk. This is my only issue so far 
 
-Deacon: 
+Deacon: I have done the out dated gauge by saying it is offline when no new data as come in within the last 15 minutes. Looking into added new devices through the the website but it look like it is not possible to do this. This is my only issue and look to see if I can find a way to make it work.
 
-Britt: 
+Britt: Finished 2 of my issues, doing the last one. No issues.
