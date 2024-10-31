@@ -347,3 +347,14 @@ Josh: looking into login and logout testing on cypress but need the firebase adm
 Deacon: I have done the out dated gauge by saying it is offline when no new data as come in within the last 15 minutes. Looking into added new devices through the the website but it look like it is not possible to do this. This is my only issue and look to see if I can find a way to make it work.
 
 Britt: Finished 2 of my issues, doing the last one. No issues.
+
+### Thursday 31/10/24
+In person stand up
+
+Declan: I will have my work ready for review once I have tested it. I will add the documentation for it over the weekend. No issues.
+
+Josh: Been working on my issues. Need to get the GitHub actions working. Need to get my reviews done. No issues
+
+Deacon: Done the admin and user panel done and doing the block panel. Added the temperature to the middle of the gauge. Only issue is getting certbot renewal to work and getting the renewal to work using the key.
+
+Britt: Done my reviews as much as I can. Working on the edit/add/update model. No issues. 
