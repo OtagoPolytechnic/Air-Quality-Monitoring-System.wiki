@@ -1,0 +1,1 @@
+[Sensor setup](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/wiki/CO2-Requirements#code-for-co2)
