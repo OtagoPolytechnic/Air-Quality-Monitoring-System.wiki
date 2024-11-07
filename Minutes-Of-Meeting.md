@@ -358,3 +358,15 @@ Josh: Been working on my issues. Need to get the GitHub actions working. Need to
 Deacon: Done the admin and user panel done and doing the block panel. Added the temperature to the middle of the gauge. Only issue is getting certbot renewal to work and getting the renewal to work using the key.
 
 Britt: Done my reviews as much as I can. Working on the edit/add/update model. No issues. 
+
+## Sprint 7
+### Thursday 7/11/24
+In person and online stand up
+
+Declan: I have made a start on my issues. Need to get the ops team to start up the backup VM. No issues.
+
+Josh: I have gotten the GitHub actions working. Doing the login testing. The login testing is my only issue.
+
+Deacon: Haven't made a branch yet. Know what I need to do for the admin page. Added 2 new sensors to the site. No issues.
+
+Britt: I finished all my issues, they’re all up for review. Will do the reviews where necessary
