@@ -370,3 +370,14 @@ Josh: I have gotten the GitHub actions working. Doing the login testing. The log
 Deacon: Haven't made a branch yet. Know what I need to do for the admin page. Added 2 new sensors to the site. No issues.
 
 Britt: I finished all my issues, they’re all up for review. Will do the reviews where necessary
+
+### Monday 11/11/24
+In person stand up
+
+Declan: I have completed my work. I need to do my reviews. No issues
+
+Josh: I am working on my last set of tests, when I am done I will put it up for review. No issues
+
+Deacon: I have done my issues. No issues
+
+Britt: I have finished all reviews I could do. I have finished the work that Deacon said to do. I need to put the poster somewhere Elise will get it. No issues.
