@@ -39,6 +39,8 @@ In the frontend folder where the package.json and the REAME.md files are located
 ## Testing
 To run the tests, you will need to make sure you are in the frontend folder if you are not then run the command `cd frontend`. Once in the frontend you will need to run `npm run test` to run all the local tests.
 
+To test the cypress tests follow the backend documentation project setup until the seed and enter `npm run seed:cypress`. Follow the rest of the backend documentation setup. Then in the frontend enter `npx cypress open`.
+
 ## Commands
 
 ### Frontend Commands
