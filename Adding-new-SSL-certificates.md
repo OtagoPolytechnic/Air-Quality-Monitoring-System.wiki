@@ -14,4 +14,4 @@ At the moment to update the Let's Encrypt you will need to do this manually by u
 ```js
 sudo certbot certonly --standalone -d co2-app.bit-op.nz -d co2-app.testing.bit-op.nz
 ```
-In the future this will be done automatically.
+This is currently being done automatically.
