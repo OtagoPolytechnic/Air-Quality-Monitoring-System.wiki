@@ -14,15 +14,29 @@ Once in the correct branch update the file by running the command
 ```js
 sudo git pull
 ```
-Once you have done this you will need to make sure you are making changes to the correct environment but commenting out the containers in the `compose.yaml` file. You can do this by running the command 
-```js
-sudo nano compose.yaml
-```
-(You can use either nano or vim use which one you prefer)
+# Testing Site
+To update the testing site you need to make sure to add tags to the frontend and backend images to display what you are testing e.g. if you are building the staging site the add the tag staging like so:
 
-Once this is done you can run the commands 
+![image](https://github.com/user-attachments/assets/304a0951-21bc-48d9-9fb2-5edaf656be2d)
+
+Once you have done this you will then need to run the commands
+
 ```js
-sudo docker compose build
-sudo docker compose up -d
+sudo docker compose -f compose.test.yaml build
+sudo docker compose -f compose.test.yaml up -d
 ```
-now the updated have been completed and the website at either `https://co2-app.testing.op-bit.nz/` or `https://co2-app.op-bit.nz/` will be displaying the changes you have made.
+
+This will now build the images and create a new container that will display the changes on `co2-app.testing.op-bit.nz`
+# Live Site
+To update the testing site you need to make sure to add tags to the frontend and backend images to display the main updated site the tag will be called main then add the tag staging like so:
+
+![image](https://github.com/user-attachments/assets/089e4609-e701-4b12-ba89-e2311ac6f0a2)
+
+Once you have done this you will then need to run the commands
+
+```js
+sudo docker compose -f compose.production.yaml build
+sudo docker compose -f compose.production.yaml up -d
+```
+
+This will now build the images and create a new container that will display the changes on `co2-app.op-bit.nz`. You will only need to the live site update once the changes you have done that sprint have been approved my the product owner.
