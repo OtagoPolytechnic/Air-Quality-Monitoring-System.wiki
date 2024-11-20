@@ -64,4 +64,4 @@ Cat your ssh:
 ## Clone the repo and run docker
 Please refer to this page of the wiki for running Docker:
 
-[Docker](https://github.com/OtagoPolytechnic/third-year-studio-2024-fresh-air/wiki/Docker)
+[Updating the website](https://github.com/OtagoPolytechnic/third-year-studio-2024-fresh-air/wiki/Updating-the-website)
