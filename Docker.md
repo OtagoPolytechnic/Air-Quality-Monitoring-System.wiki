@@ -62,16 +62,6 @@ Cat your ssh:
 **Copy all the file text and add to your github account**
 
 ## Clone the repo and run docker
-***Make sure http and https is enabled for your VM***
-Clone Repo and cd into it.
+Please refer to this page of the wiki for running Docker:
 
-#### Run docker via compose:
-This will build and run the project.
-***Make sure you are in the correct branch you want***
-```
-docker compose up
-```
-To put into foreground
-Ctr z
-
-**Close putty or other terminal without logging out or exit command, other wise the docker compose will be shutdown**
+[Docker](https://github.com/OtagoPolytechnic/third-year-studio-2024-fresh-air/wiki/Docker)
