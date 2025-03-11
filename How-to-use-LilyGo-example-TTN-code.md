@@ -7,7 +7,7 @@ Select branch lilygo-test-code, find the folder LilyGo example code.
 There should be 2 folders within the LilyGo example code folder. Open the libraries folder and in your Arduino IDE install the 3 libraries (RadioLib, U8g2, XPowersLIB)
 
 ### Step 3: 
-If you haven't already register your Lora module on The Things Network using this tutorial starting at "[Onboarding to The Things Stack](https://www.thethingsindustries.com/docs/hardware/devices/models/lilygo-lora32/)" Note: We are using Frequency plan Australia 915-928 MHz, FSB 2 (used by TTN).
+If you haven't already register your Lora module on The Things Network on your own account using this tutorial starting at "[Onboarding to The Things Stack](https://www.thethingsindustries.com/docs/hardware/devices/models/lilygo-lora32/)" Note: We are using Frequency plan Australia 915-928 MHz, FSB 2 (used by TTN).
 
 Open the RadioLib_OTAA_923 folder and then the RadioLib_OTAA_923.ino file.
 
