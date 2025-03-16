@@ -38,7 +38,7 @@ Head to ``Live Data`` in you TTN console and you should see your LoRa module con
 
 # Troubleshooting
 * ``DevNonce is too small``
-* * If you get this issue head to your end device settings:
+  * If you get this issue head to your end device settings:
 ![settingsTTN](https://github.com/user-attachments/assets/bfaae824-6b49-4f4c-97bb-66eec2c00571)
 Then head to Join Settings, click expand and then tick the setting ``Resets join nonces``:
 ![joinNonce](https://github.com/user-attachments/assets/da2e9725-b617-4b6f-afb3-a220b6d3a4a3)
