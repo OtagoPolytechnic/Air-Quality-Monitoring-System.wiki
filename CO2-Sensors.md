@@ -1,5 +1,5 @@
 To see how to edit the CO2 sensors please head to this wiki which will explain it all:
-[Sensor setup](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/wiki/CO2-Requirements#code-for-co2)
+[Sensor setup](#co2-module-setup)
 
 
 # Naming Co2 sensors in The Things Network
