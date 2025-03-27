@@ -1,4 +1,5 @@
 # Table of Contents
+* [Naming Conventions](#naming-conventions)
 * [Updated LilyGo Instructions](#connect-lilyGo-to-theThingsNetwork)
   * [Step 1](#step-1)
   * [Step 2](#step-2)
@@ -6,6 +7,21 @@
   * [Step 4](#step-4)
   * [Step 5](#step-5)
 * [Deprecated Work](#deprecated)
+
+# Naming Co2 sensors in The Things Network
+When naming Co2 sensors keep the names consistent between the webapp (devices api) and The Things Network
+
+If there is a change to the webpage make sure you update The Things Network to reflect those chages
+
+### Naming Conventions
+1. Click on the end device you want to change
+2. Click on settings
+3. Edit the end device name
+
+![](https://github.com/user-attachments/assets/aa1ba0b2-ec8b-4852-81ff-d2a50937610b)
+
+4. Click Save changes button
+
 
 # Connect LilyGo to TheThingsNetwork
 
