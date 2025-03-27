@@ -1,5 +1,5 @@
 To see how to edit the CO2 sensors please head to this wiki which will explain it all:
-[Sensor setup](#co2-module-setup)
+[Sensor setup](https://github.com/OtagoPolytechnic/third-year-studio-2024-fresh-air/wiki/CO2-Module-Setup)
 
 
 # Naming Co2 sensors in The Things Network
