@@ -1,4 +1,98 @@
-# Here is where our teams minutes of meeting will live
+# Here is where our teams minutes of meeting will live  
+  
+## Sprint 1 Retrospective  
+### 19/03/2025  
+  
+### Liz  
+Loved - Communication with product owners  
+Loathed – Documentation is a bit difficult because things change so quickly  
+Longed for – A collaborative, dynamic hardware research doc  
+Learned  
+SMART goals for future sprints  
+   
+### Ben M  
+Loved - Developed a better understanding of the codebase  
+Loathed  
+Longed for – To clear out the old stuff from the wiki  
+Learned  
+SMART goals for future sprints  
+   
+### Rory  
+Loved – We had good team communication  
+Loathed  
+Longed for  
+Learned  
+SMART goals for future sprints – Book in a meeting with the product owners Re:Graphs  
+   
+### Ben  
+Loved  
+Loathed – Too many dots on the graphs  
+Longed for  
+Learned  
+SMART goals for future sprints  
+   
+### Bernie  
+Loved – Elise said I could create selenium tests as opposed to continuing  trying to get the Cypress tests to run properly  
+Loathed – The sprint retrospective notes aren’t perfectly filled out  
+Longed for  
+Learned  
+SMART goals for future sprints   
+   
+### Meeting with Krissi        6/03/25  
+  
+![image](https://github.com/user-attachments/assets/a6aa92ef-e51c-4d0f-a2b9-180d5ffd4b3e)
+![image](https://github.com/user-attachments/assets/f1599280-2fef-46fa-b13f-bc657917ab6a)
+  
+Also from Krissi that was not written on the board:  
+- Add module to Krissi's office  
+- Faster updating of CO2 sensor data  
+  
+ 
+Wants to check the accuracy of sensors – is the sensor being on the desk near the computer affecting the temperature reading? It doesn’t have to be   scientifically accurate but a consistent reading for each room so you can see if the room is much hotter than normal/the C02 level is much higher  
+              -Two sensors in each room could be helpful with this  
+              -An outdoor sensor could also be useful  
+ 
+Lost ability to look at temperature at one point. Sad  
+Mostly just wants C02 and temps  
+Doesn’t really need to see Martins house  
+Likes the dashboard view  
+Uses it a couple of times a week  
+Would like faster updates  
+Likes the gauge  
+Isn’t sure which sensor is which, had one named Kevin for awhile – we could look at mapping the existing sensors and adding name tags to them.   
+You can do this by breathing on them and looking at the graph suddenly going up…maybe sanitize it afterwards  
+-Could ask the users what they would like them to be named in their classrooms/offices  
+-Or make them location based  
+ 
+How long do the sensors last? We would ideally like to set it up so it runs for a few years after we leave  
+Would like the temps displayed differently – maybe displayed in a different graph and have a button that toggles between C02 and temp?  
+ 
+### Meeting with Elise 6/03/25  
+  
+C02 is heavier than air, sensor should go in the middle of the room  
+Would use it more if the data could be trusted  
+Contingency plan suggestions on the website? e.g., if there is too much C02, open a window. Might not be necessary for Polytech but maybe for expansion into High Schools  
+D105b doesn’t have a sensor but is prone to C02 buildup  
+12hr graph, used to give 12 hours of data instead of a  reading for the past 12 hours  
+Computer off = no data   
+              Better if self powered, rechargeable batteries could be an option, although you don't really need a reading if you're not in the room but  
+ it can be good to check conditions before a class  
+LED on the sensor itself could be a good idea e.g., if there is too much C02 red etc.  
+Which rooms are the most prone to being too high in C02 could be valuable data when requesting better a better ventilation system from the powers that be  
+              Also physical symptoms of C02 inhalation and what could be done in the meantime like Peace lilies   
+               
+Doesn’t like the gauge  
+Overview of all the rooms  
+Put sensors in office with temp  
+Overview off all the rooms  
+Zones in the project room as it’s an L shape. Maybe 3  
+Favourite rooms e.g., Ones on your timetable  
+Phone bookmark or progressive web app  
+Site isn’t very accessible              
+              -Build desktop shortcut into all computers  
+Someone made a map of the building so you can click on a classroom…that’d be cool  
+Edward Tufte data visualization book is Elise recommended  
+
 ## Sprint 1
 ### Tuesday 30/7/24
 Online stand up:
