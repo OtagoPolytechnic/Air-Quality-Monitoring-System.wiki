@@ -37,7 +37,7 @@ Google your board model + "pin out" to ensure you've got the right ones.
 ## Instructions
 
 ### Step 1: IDE Setup
-In ArduinoIDE, you must install RadioLib, MHZ19 (all caps), and esp32 libraries.
+In ArduinoIDE, you must install RadioLib and esp32 libraries.
 
 Then, Open File -> Preferences, then click the icon next to the "Additional Boards Manager URLs" section and paste the following: 
 
