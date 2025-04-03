@@ -15,11 +15,6 @@ SMART goals
 * Implement soft deadlines   
 * Collate wiki information   
   
-
-
-
-
-# Here is where our teams minutes of meetings will live  
   
 ## Sprint 1 Retrospective  
 ### 19/03/2025  
