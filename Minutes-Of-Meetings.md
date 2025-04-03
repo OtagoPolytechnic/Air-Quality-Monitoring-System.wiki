@@ -64,13 +64,6 @@ SMART goals for future sprints
    
 ### Meeting with Krissi        6/03/25  
   
-![image](https://github.com/user-attachments/assets/a6aa92ef-e51c-4d0f-a2b9-180d5ffd4b3e)
-![image](https://github.com/user-attachments/assets/f1599280-2fef-46fa-b13f-bc657917ab6a)
-  
-Also from Krissi that was not written on the board:  
-- Add module to Krissi's office  
-- Faster updating of CO2 sensor data  
-  
  
 Wants to check the accuracy of sensors – is the sensor being on the desk near the computer affecting the temperature reading? It doesn’t have to be   scientifically accurate but a consistent reading for each room so you can see if the room is much hotter than normal/the C02 level is much higher  
               -Two sensors in each room could be helpful with this  
@@ -116,6 +109,14 @@ Site isn’t very accessible
               -Build desktop shortcut into all computers  
 Someone made a map of the building so you can click on a classroom…that’d be cool  
 Edward Tufte data visualization book is Elise recommended  
+  
+![image](https://github.com/user-attachments/assets/a6aa92ef-e51c-4d0f-a2b9-180d5ffd4b3e)
+![image](https://github.com/user-attachments/assets/f1599280-2fef-46fa-b13f-bc657917ab6a)
+  
+Also from Krissi that was not written on the board:  
+- Add module to Krissi's office  
+- Faster updating of CO2 sensor data  
+  
 
 ## Sprint 1
 ### Tuesday 30/7/24
