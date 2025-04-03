@@ -14,6 +14,13 @@ SMART goals
 * Firebase admin login information
 * Implement soft deadlines   
 * Collate wiki information   
+
+* Graphs continued for Ben C  
+* Changing of the gauge layout  
+* Landing page change  
+* Continue overview table  
+* Add new C02 function button 
+* Test Admin error new code    
   
   
 ## Sprint 1 Retrospective  
