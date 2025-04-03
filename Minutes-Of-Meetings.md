@@ -1,3 +1,17 @@
+# Sprint 2 Retrospective 	  
+  
+### 3/04/25
+  
+## Hardware  
+Change in direction was a little stressful, with learning a new module 
+Frontend stuff was ok  
+  
+Good workflow   
+Good teamwork  
+  
+
+
+
 # Here is where our teams minutes of meetings will live  
   
 ## Sprint 1 Retrospective  
