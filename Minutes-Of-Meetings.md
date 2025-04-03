@@ -8,7 +8,7 @@ QA keeps getting stuck but has time scheduled with Paul next week for help
   
 We had good workflow and good teamwork  
   
-SMART goals for Sprint 3/4  
+SMART goals for Sprint 3  
   
 * Add to the codebase  
 * Tests for the new code  - Maybe Jest tests + manual testing  acceptance criteria  
