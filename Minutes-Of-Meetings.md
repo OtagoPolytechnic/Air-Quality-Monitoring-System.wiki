@@ -3,6 +3,7 @@
 ## Hardware  
 Change in direction was a little stressful, learning a new module 
 Frontend stuff was ok  
+Would like to do a little more work on the backend next sprint  
   
 We had good workflow and good teamwork  
   
