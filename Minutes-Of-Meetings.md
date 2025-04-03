@@ -1,14 +1,17 @@
-# Sprint 2 Retrospective 	  
-  
-### 3/04/25
+# Sprint 2 Retrospective  3/04/25  
   
 ## Hardware  
-Change in direction was a little stressful, with learning a new module 
+Change in direction was a little stressful, learning a new module 
 Frontend stuff was ok  
   
-Good workflow   
-Good teamwork  
+We had good workflow and good teamwork  
   
+SMART goals  
+  
+Add to the codebase  
+Tests for the new code  - Maybe Jest tests + manual testing  acceptance criteria  
+Firebase admin login information  
+
 
 
 
