@@ -1,14 +1,14 @@
 ## Sprint 2 Retrospective  
 ### 3/04/25  
   
-Hardware    
-Change in direction was a little stressful, learning a new module   
+Hardware the change in direction was a little stressful, learning a new module   
 Frontend stuff was ok  
 Would like to do a little more work on the backend next sprint  
+QA keeps getting stuck but has time scheduled with Paul next week for help  
   
 We had good workflow and good teamwork  
   
-SMART goals  
+SMART goals for Sprint 3/4  
   
 * Add to the codebase  
 * Tests for the new code  - Maybe Jest tests + manual testing  acceptance criteria  
