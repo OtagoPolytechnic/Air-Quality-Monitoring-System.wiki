@@ -27,26 +27,24 @@ SMART goals for Sprint 3
 ## Sprint 1 Retrospective  
 ### 19/03/2025  
   
-### Liz  
-Loved - Communication with product owners  
-Loathed – Documentation is a bit difficult because things change so quickly  
-Longed for – A collaborative, dynamic hardware research doc  
+Communication with product owners was good  
+Documentation is a bit difficult because things change so quickly  
+
    
-### Ben M  
-Loved - Developed a better understanding of the codebase  
-Longed for – To clear out the old stuff from the wiki  
+We all developed a better understanding of the codebase  
+
+We had good team communication  
+  
+SMART goals for future sprints   
+Clear out the old stuff from the wiki  
+Book in a meeting with the product owners Re:Graphs  
+A collaborative, dynamic hardware research doc  
+
+ 
  
    
-### Rory  
-Loved – We had good team communication  
-SMART goals for future sprints – Book in a meeting with the product owners Re:Graphs  
-   
-### Ben  
-Loathed – Too many dots on the graphs  
-   
-### Bernie  
-Loved – Elise said I could create selenium tests as opposed to continuing  trying to get the Cypress tests to run properly  
-Loathed – The sprint retrospective notes aren’t perfectly filled out  
+  
+  
   
    
 ### Meeting with Krissi        6/03/25  
