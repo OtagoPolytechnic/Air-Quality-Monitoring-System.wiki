@@ -8,9 +8,11 @@ We had good workflow and good teamwork
   
 SMART goals  
   
-Add to the codebase  
-Tests for the new code  - Maybe Jest tests + manual testing  acceptance criteria  
-Firebase admin login information  
+* Add to the codebase  
+* Tests for the new code  - Maybe Jest tests + manual testing  acceptance criteria  
+* Firebase admin login information
+* Implement soft deadlines    
+  
 
 
 
