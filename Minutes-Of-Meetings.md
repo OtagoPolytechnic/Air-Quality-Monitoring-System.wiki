@@ -31,36 +31,23 @@ SMART goals for Sprint 3
 Loved - Communication with product owners  
 Loathed – Documentation is a bit difficult because things change so quickly  
 Longed for – A collaborative, dynamic hardware research doc  
-Learned  
-SMART goals for future sprints  
    
 ### Ben M  
 Loved - Developed a better understanding of the codebase  
-Loathed  
 Longed for – To clear out the old stuff from the wiki  
-Learned  
-SMART goals for future sprints  
+ 
    
 ### Rory  
 Loved – We had good team communication  
-Loathed  
-Longed for  
-Learned  
 SMART goals for future sprints – Book in a meeting with the product owners Re:Graphs  
    
 ### Ben  
-Loved  
 Loathed – Too many dots on the graphs  
-Longed for  
-Learned  
-SMART goals for future sprints  
    
 ### Bernie  
 Loved – Elise said I could create selenium tests as opposed to continuing  trying to get the Cypress tests to run properly  
 Loathed – The sprint retrospective notes aren’t perfectly filled out  
-Longed for  
-Learned  
-SMART goals for future sprints   
+  
    
 ### Meeting with Krissi        6/03/25  
   
