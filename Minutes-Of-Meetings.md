@@ -12,7 +12,8 @@ SMART goals
 * Add to the codebase  
 * Tests for the new code  - Maybe Jest tests + manual testing  acceptance criteria  
 * Firebase admin login information
-* Implement soft deadlines    
+* Implement soft deadlines   
+* Collate wiki information   
   
 
 
