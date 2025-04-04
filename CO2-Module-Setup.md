@@ -2,9 +2,9 @@
 * [Naming Conventions](#naming-conventions)
 * [Updated LilyGo Instructions](#connect-lilyGo-to-theThingsNetwork)
   * [Prerequisites](#prerequisites)
-  * [Step 1](#step-1-ide-setup)
-  * [Step 2](#step-2-ttn-device-setup)
-  * [Step 3](#step-3-code)
+  * [Step 1: IDE Setup](#step-1-ide-setup)
+  * [Step 2: TTN Setup](#step-2-ttn-device-setup)
+  * [Step 3: Code](#step-3-code)
 
 * [Deprecated Work](#deprecated)
 
