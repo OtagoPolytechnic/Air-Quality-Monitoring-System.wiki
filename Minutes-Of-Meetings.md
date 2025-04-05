@@ -89,6 +89,8 @@ Site isn’t very accessible
               -Build desktop shortcut into all computers  
 Someone made a map of the building so you can click on a classroom…that’d be cool  
 Edward Tufte data visualization book is Elise recommended  
+  
+  
  
 Below are notes **Liz** wrote listing Elise's suggestions.  
 
