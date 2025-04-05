@@ -92,7 +92,7 @@ Edward Tufte data visualization book is Elise recommended
  
 Below are notes **Liz** wrote listing Elise's suggestions.  
 
-![Media](https://github.com/user-attachments/assets/a7e9f6d9-2ef1-4fdc-b832-57869014fc3e) 
+![430581338-a7e9f6d9-2ef1-4fdc-b832-57869014fc3e](https://github.com/user-attachments/assets/92b24d4e-0d5c-4bf4-9b2e-ecabc3a796f2)
 ![Media (1)](https://github.com/user-attachments/assets/3a111b2f-fbac-4bcb-97c4-03ea15635a05)
 
   
