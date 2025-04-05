@@ -16,7 +16,7 @@ SMART goals for Sprint 3
 * Implement soft deadlines   
 * Collate wiki information   
 
-* Graphs continued for Ben C  
+* Graphs continued  
 * Changing of the gauge layout  
 * Landing page change  
 * Continue overview table  
