@@ -6,7 +6,6 @@ From the bash terminal run the following commands:
 cd backend
 npm install
 touch .env
-docker run -p 5432:5432 -e POSTGRES_PASSWORD=mysecretpassword -d postgres
 ```
 
 Open docker desktop and open the terminal:
