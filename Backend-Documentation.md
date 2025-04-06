@@ -1,8 +1,7 @@
 ## Project Setup
 To setup locally, from the project root.  
-Start Docker from the desktop and make sure you are in the backend directory.
 
-From the terminal run the following commands:
+From the bash terminal run the following commands:
 ```js
 cd backend
 npm install
@@ -10,28 +9,29 @@ touch .env
 docker run -p 5432:5432 -e POSTGRES_PASSWORD=mysecretpassword -d postgres
 ```
 
+Open docker desktop and open the terminal:
+![image](https://github.com/user-attachments/assets/38e0d150-36c8-4f44-b12e-4f5145230d75)
+
+Run the following command:
+```
+docker run -p 5432:5432 -e POSTGRES_PASSWORD=mysecretpassword -d postgres
+```
+
+
 **IMPORTANT** If you already have a `.env` and for some reason you have used production API URL, please remove it.  
 
-Set your created `.env` file to  
+Paste in your created `.env` file:
 ```js
 DATABASE_URL=postgresql://postgres:mysecretpassword@localhost:5432/postgres
 ```
 
-You will also need to attach the Firebase Admin SDK keys to the `.env`
+You will also need to attach the Firebase Admin SDK keys to the `.env`. These are found in the fresh air keepass under firebase .env info in the notes
+They will like something like this:
 ```js
-DATABASE_URL=<DatabaseURL>
-FIREBASE_TYPE=<ServiceAccount>
-FIREBASE_PROJECT_ID=<ProjectID>
-FIREBASE_PRIVATE_KEY_ID=<PrivateKeyID>
-FIREBASE_PRIVATE_KEY=<PrivateKey>
-FIREBASE_CLIENT_EMAIL=<ClientEmail>
-FIREBASE_CLIENT_ID=<ClientID>
-FIREBASE_AUTH_URI=<AuthURI>
-FIREBASE_TOKEN_URI=<TokenURI>
-FIREBASE_AUTH_PROVIDER_X509_CERT_URL=<AuthCertURL>
-FIREBASE_CLIENT_X509_CERT_URL=<ClientCertURL>
-FIREBASE_UNIVERSE_DOMAIN=<Domain>
-FIREBASE_DATABASE_URL=<DatabaseURL>
+DATABASE_URL=<SENSITIVE>
+FIREBASE_TYPE=<SENSITIVE>
+FIREBASE_PROJECT_ID=<SENSITIVE>
+etc
 ```
 
 
@@ -62,6 +62,7 @@ npm run dev
 
 
 ## Docker Cleanup
+**NEED TO CHECK WITH ROB IF THIS STILL APPLIES**
 When finished with local environment, delete containers, images, volumes from docker desktop.  
 Remove `DATABASE_URL` from your `.env` to prevent any potential mishaps. Or delete your `.env`.
 
