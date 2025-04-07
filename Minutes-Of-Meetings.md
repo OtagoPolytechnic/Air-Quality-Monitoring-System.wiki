@@ -3,10 +3,9 @@
   
 ### Hardware  
 The change in direction was a slight challenge  
-### Frontend  
+### Dev
 Everything went smoothly    
-### Backend  
-Would like to do a little more work the next sprint  
+Would like to do a little more work on the backend next sprint  
 ### QA  
 Is stuck but has time scheduled with Paul next week for help  
 
