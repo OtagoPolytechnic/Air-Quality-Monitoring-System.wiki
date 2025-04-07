@@ -4,7 +4,7 @@
 Hardware the change in direction was a slight challenge  
 Frontend stuff was ok  
 Would like to do a little more work on the backend next sprint  
-QA is stuck but has time scheduled with Paul and Bradley next week for help  
+QA is stuck but has time scheduled with Paul next week for help  
   
 We had good workflow and good teamwork  
   
