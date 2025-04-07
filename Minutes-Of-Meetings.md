@@ -6,7 +6,7 @@ The change in direction was a slight challenge
 ### Frontend  
 Everything went smoothly    
 ### Backend  
-Would like to do a little more work on it in the next sprint  
+Would like to do a little more work the next sprint  
 ### QA  
 Is stuck but has time scheduled with Paul next week for help  
 
