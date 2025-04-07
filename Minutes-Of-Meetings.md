@@ -1,7 +1,7 @@
 ## Sprint 2 Retrospective  
 ### 3/04/25  
   
-Hardware the change in direction was a little stressful, learning a new module   
+Hardware the change in direction was a slight challenge
 Frontend stuff was ok  
 Would like to do a little more work on the backend next sprint  
 QA keeps getting stuck but has time scheduled with Paul next week for help  
