@@ -73,6 +73,19 @@ Would like the temps displayed differently – maybe displayed in a different gr
  
 ### Meeting with Elise 6/03/25  
   
+Below are notes **Liz** wrote listing Elise's suggestions.  
+
+![430581338-a7e9f6d9-2ef1-4fdc-b832-57869014fc3e](https://github.com/user-attachments/assets/92b24d4e-0d5c-4bf4-9b2e-ecabc3a796f2)
+![Media (1)](https://github.com/user-attachments/assets/3a111b2f-fbac-4bcb-97c4-03ea15635a05)
+
+  
+
+  
+Also from Krissi that was not written on the board:  
+- Add module to Krissi's office  
+- Faster updating of CO2 sensor data  
+  
+  
 C02 is heavier than air, sensor should go in the middle of the room  
 Would use it more if the data could be trusted  
 Contingency plan suggestions on the website? e.g., if there is too much C02, open a window. Might not be necessary for Polytech but maybe for expansion into High Schools  
@@ -99,14 +112,3 @@ Edward Tufte data visualization book is Elise recommended
   
   
  
-Below are notes **Liz** wrote listing Elise's suggestions.  
-
-![430581338-a7e9f6d9-2ef1-4fdc-b832-57869014fc3e](https://github.com/user-attachments/assets/92b24d4e-0d5c-4bf4-9b2e-ecabc3a796f2)
-![Media (1)](https://github.com/user-attachments/assets/3a111b2f-fbac-4bcb-97c4-03ea15635a05)
-
-  
-
-  
-Also from Krissi that was not written on the board:  
-- Add module to Krissi's office  
-- Faster updating of CO2 sensor data  
