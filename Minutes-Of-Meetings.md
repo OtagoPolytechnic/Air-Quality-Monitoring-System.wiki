@@ -2,13 +2,16 @@
 ### 3/04/25  
   
 ### Hardware  
-the change in direction was a slight challenge  
+The change in direction was a slight challenge  
 ### Frontend  
-stuff was ok  
+Everything went smoothly    
 ### Backend  
-would like to do a little more work on it in the next sprint  
+Would like to do a little more work on it in the next sprint  
 ### QA  
-is stuck but has time scheduled with Paul next week for help  
+Is stuck but has time scheduled with Paul next week for help  
+
+  
+Loved  
   
 We had good workflow and good teamwork  
   
