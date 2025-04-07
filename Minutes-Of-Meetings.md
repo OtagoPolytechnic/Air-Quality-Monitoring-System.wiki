@@ -1,10 +1,14 @@
 ## Sprint 2 Retrospective  
 ### 3/04/25  
   
-### Hardware the change in direction was a slight challenge  
-### Frontend stuff was ok  
-### Backend would like to do a little more work on it in the next sprint  
-### QA is stuck but has time scheduled with Paul next week for help  
+### Hardware  
+the change in direction was a slight challenge  
+### Frontend  
+stuff was ok  
+### Backend  
+would like to do a little more work on it in the next sprint  
+### QA  
+is stuck but has time scheduled with Paul next week for help  
   
 We had good workflow and good teamwork  
   
