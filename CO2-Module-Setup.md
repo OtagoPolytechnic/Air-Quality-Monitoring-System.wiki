@@ -9,13 +9,6 @@
 * [Troubleshooting](#troubleshooting)
 * [Deprecated Work](#deprecated)
 
-
-1. Click on the end device you want to change
-2. Click on settings
-3. Edit the end device name
-4. Click Save changes button
-
-
 # Connect LilyGo to TheThingsNetwork
 
 The instructions below are steps on how to set up a LilyGo module and connecting it to TTN.
@@ -86,7 +79,6 @@ function decodeUplink(input) {
     };
 }
 ```
-
 
 ![payloadTTN](https://github.com/user-attachments/assets/ae6c9883-6274-440d-9b90-2635876638dd)
 ![image](https://github.com/user-attachments/assets/5d0e133a-e930-4555-b563-e4a947ef0244)
