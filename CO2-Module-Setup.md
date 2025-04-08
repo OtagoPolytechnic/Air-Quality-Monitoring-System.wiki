@@ -22,20 +22,27 @@ The instructions below are steps on how to set up a LilyGo module and connecting
 
 ## Prerequisites
 
-You need to sign in to TTN using the IOT account.
+**Components:**
+- T3 V2_1.6.1 LilyGo board
+- USB micro B cable (old android charger)
+- PC with ArduinoIDE installed
 
-If not already outlined in documentation, find the CS, DIO/IRQ (interrupt pin), RST, and a to be used as additional interrupt OR a GPIO pin. 
+You will need your own TheThingsNetwork (TTN) account for development and testing purposes. These instructions will assume you're using your own account. 
 
-Google your board model + "pin out" to ensure you've got the right ones.
+Ensure you're using the board specified in the components list. If you're using a different model, you will need to find the CS, DIO/IRQ (interrupt pin), RST, and a to be used as additional interrupt OR a GPIO pin. Google your board model + "pin out" to ensure you've got the right ones.
 
 ## Instructions
 
 ### Step 1: IDE Setup
-In ArduinoIDE, you must install RadioLib and esp32 libraries.
 
-Then, Open File -> Preferences, then click the icon next to the "Additional Boards Manager URLs" section and paste the following: 
+In the ArduinoIDE, click the **second icon in the left-hand menu** (Boards Manager) or select **Tools -> Board: -> Boards Manager…**, then search **esp32** in the search field, select the latest releases and click install.
 
-```https://espressif.github.io/arduino-esp32/package_esp32_index.json```
+![image](https://github.com/user-attachments/assets/a5dac74a-46bf-4fcb-8bae-97d6fe66ac76)
+<hr/>
+
+Then, Open **File -> Preferences**, then click the icon next to the **"Additional Boards Manager URLs"** section and paste the following: 
+
+`https://espressif.github.io/arduino-esp32/package_esp32_index.json`
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/1a4baff0-88b4-42dc-aa5c-4465f3f73dc6" />
@@ -43,14 +50,26 @@ Then, Open File -> Preferences, then click the icon next to the "Additional Boar
 <img src="https://github.com/user-attachments/assets/d2f2cc42-d5c3-4816-bf24-4d6654b978e1" width="500"/>
 </div>
 
-Click Tools -> Board Revision -> Select your board model
+<hr/>
+
+Click **Tools -> Board Revision -> Select your board model**
 
 > For the V1.6.1 model:
+
 ![image](https://github.com/user-attachments/assets/e4e7e1e5-8b16-4823-a26b-ac2db777f638)
+
+<hr/>
+
+Connect the board to your computer with a micro USB cable.
+
+Click the **Select Board drop down** (or go to the tools menu) and select the right COM port and board
 
 ### Step 2: TTN Device Setup
 
-If you haven't already register your Lora module on The Things Network on your own account using this tutorial starting at "[Onboarding to The Things Stack](https://www.thethingsindustries.com/docs/hardware/devices/models/lilygo-lora32/)" Note: We are using Frequency plan ```Australia 915-928 MHz, FSB 2 (used by TTN)``` and ```Regional Parameter revision B```
+Ensure you're logged in to _your personal TTN account_.
+
+First, make 
+If you haven't already registered your Lora module on The Things Network on your own account using this tutorial starting at "[Onboarding to The Things Stack](https://www.thethingsindustries.com/docs/hardware/devices/models/lilygo-lora32/)" Note: We are using Frequency plan ```Australia 915-928 MHz, FSB 2 (used by TTN)``` and ```Regional Parameter revision B```
 
 On your TTN cloud console head to Payload formatters, Use custom Javascript formatter
 Copy and paste this in:
