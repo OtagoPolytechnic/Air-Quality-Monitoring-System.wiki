@@ -1,24 +1,18 @@
 # Table of Contents
-* [Naming Conventions](#naming-conventions)
-* [Updated LilyGo Instructions](#connect-lilyGo-to-theThingsNetwork)
+* [Connecting LilyGo to TheThingsNetwork](#connect-lilyGo-to-theThingsNetwork)
   * [Prerequisites](#prerequisites)
   * [Step 1: IDE Setup](#step-1-ide-setup)
   * [Step 2: TTN Setup](#step-2-ttn-device-setup)
   * [Step 3: Code](#step-3-code)
-
+* [:construction: CO2 Software Instructions (to be added)](#co2-software-instructions)
+* [:construction: Adding Device to the App (to be added)](#add-new-device-in-app)
+* [Troubleshooting](#troubleshooting)
 * [Deprecated Work](#deprecated)
 
-# Naming Co2 sensors in The Things Network
-When naming Co2 sensors keep the names consistent between the webapp (devices api) and The Things Network
-
-If there is a change to the webpage make sure you update The Things Network to reflect those changes
 
 1. Click on the end device you want to change
 2. Click on settings
 3. Edit the end device name
-
-![](https://github.com/user-attachments/assets/aa1ba0b2-ec8b-4852-81ff-d2a50937610b)
-
 4. Click Save changes button
 
 
@@ -104,8 +98,13 @@ SX1276 radio = new Module(18, 26, 23, 33);
 
 Upload code to your module. Then, open your Serial Monitor and navigate to the Live Data tab in TTN. You should see it fail to join at first and succeed on the next try.
 
+<hr/>
+
+# 🚧 CO2 Software Instructions (to be added)
 
 <hr/>
+
+# 🚧 Adding Device to the App (to be added)
 
 # Deprecated
 
