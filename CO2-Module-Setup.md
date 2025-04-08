@@ -4,8 +4,8 @@
   * [Step 1: IDE Setup](#step-1-ide-setup)
   * [Step 2: TTN Setup](#step-2-ttn-device-setup)
   * [Step 3: Code](#step-3-code)
-* [:construction: CO2 Software Instructions (to be added)](#co2-software-instructions)
-* [:construction: Adding Device to the App (to be added)](#add-new-device-in-app)
+* [:construction: CO2 Software Instructions (to be added)](#-co2-software-instructions-to-be-added)
+* [:construction: Adding Device to the App (to be added)](#adding-device-to-the-app-to-be-added)
 * [Troubleshooting](#troubleshooting)
 * [Deprecated Work](#deprecated)
 
