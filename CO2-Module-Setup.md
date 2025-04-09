@@ -20,9 +20,11 @@ The instructions below are steps on how to set up a LilyGo module and connecting
 - USB micro B cable (old android charger)
 - PC with ArduinoIDE installed
 
-You will need your own TheThingsNetwork (TTN) account for development and testing purposes. These instructions will assume you're using your own account. 
+1. **You will need your own TheThingsNetwork (TTN) account for development and testing purposes**. These instructions will assume you're using your own account. 
 
-Ensure you're using the board specified in the components list. If you're using a different model, you will need to find the CS, DIO/IRQ (interrupt pin), RST, and a to be used as additional interrupt OR a GPIO pin. Google your board model + "pin out" to ensure you've got the right ones.
+2. **If you're using the specified board in the components list**, [skip to step 1](#step-1-ide-setup). 
+
+If you're using a different model, you will need to find the CS, DIO/IRQ (interrupt pin), RST, and a to be used as additional interrupt OR a GPIO pin. Google your board model + "pin out" to ensure you've got the right ones.
 
 ## Instructions
 
@@ -30,7 +32,10 @@ Ensure you're using the board specified in the components list. If you're using 
 
 In the ArduinoIDE, click the **second icon in the left-hand menu** (Boards Manager) or select **Tools -> Board: -> Boards Manager…**, then search **esp32** in the search field, select the latest releases and click install.
 
-![image](https://github.com/user-attachments/assets/a5dac74a-46bf-4fcb-8bae-97d6fe66ac76)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/a5dac74a-46bf-4fcb-8bae-97d6fe66ac76" width="400"/>
+</div>
+
 <hr/>
 
 Then, Open **File -> Preferences**, then click the icon next to the **"Additional Boards Manager URLs"** section and paste the following: 
@@ -45,26 +50,46 @@ Then, Open **File -> Preferences**, then click the icon next to the **"Additiona
 
 <hr/>
 
-Click **Tools -> Board Revision -> Select your board model**
+Connect the board to your computer with a micro USB cable.
 
-> For the V1.6.1 model:
+Click the **Select Board drop down** (or go to the tools menu), select your COM port, **Click Select Other Board and Port -> Search "lora32" -> Select "TTGO LoRa32-OLED" -> Click OK**
 
-![image](https://github.com/user-attachments/assets/e4e7e1e5-8b16-4823-a26b-ac2db777f638)
+Click **Tools -> Board Revision -> TTGO LoRa32 V2.1 (1.6.1)**
+
+<div align="center">
+
+<img src="https://github.com/user-attachments/assets/e4e7e1e5-8b16-4823-a26b-ac2db777f638" width="500"/>
+
+</div>
 
 <hr/>
 
-Connect the board to your computer with a micro USB cable.
-
-Click the **Select Board drop down** (or go to the tools menu) and select the right COM port and board
-
 ### Step 2: TTN Device Setup
 
-Ensure you're logged in to _your personal TTN account_.
+Ensure you're logged in to _your personal TTN account_. Make a new application with a relevant name e.g. "co2-sensor-test".
 
-First, make 
-If you haven't already registered your Lora module on The Things Network on your own account using this tutorial starting at "[Onboarding to The Things Stack](https://www.thethingsindustries.com/docs/hardware/devices/models/lilygo-lora32/)" Note: We are using Frequency plan ```Australia 915-928 MHz, FSB 2 (used by TTN)``` and ```Regional Parameter revision B```
+> **Note:** you DO NOT need to make a new application if you're using the opiot account. You will still need to make a new device within the selected application though.
 
-On your TTN cloud console head to Payload formatters, Use custom Javascript formatter
+Within the selected application, navigate to **End Devices -> Register End Device**. 
+
+In the **End device type section, under Input Method**, select the `Enter end device specifics manually option`.
+
+<img src="https://github.com/user-attachments/assets/5e447ab5-62c5-4019-aae0-4e50af358924" width="400"/>
+
+Configure the following details:
+
+* LoRaWAN version: **LoRaWAN Specification 1.1.0**
+* Regional parameters version: **RP001 Regional Parameters 1.1 revision B**
+
+For the **Provisioning information**, enter the following details:
+
+* JoinEUI: 0000000000000000
+* DevEUI, AppKey & NwkKey: **Generate by clicking the Generate button.**
+
+After configuring your device, **select the Register end device button**.
+
+Done! Now in your new device, head to the **Payload Formatters tab -> Use custom JavaScript formatter**
+
 Copy and paste this in:
 
 ```C++
@@ -80,34 +105,55 @@ function decodeUplink(input) {
 }
 ```
 
-![payloadTTN](https://github.com/user-attachments/assets/ae6c9883-6274-440d-9b90-2635876638dd)
-![image](https://github.com/user-attachments/assets/5d0e133a-e930-4555-b563-e4a947ef0244)
+<div align="center">
 
-Don't forget to press "Save"!!
+<img src="https://github.com/user-attachments/assets/02a6ac97-fe54-49bd-bf22-109c83b3481e" width="700"/>
+
+<img src="https://github.com/user-attachments/assets/5d0e133a-e930-4555-b563-e4a947ef0244" width="700"/>
+
+</div>
+
+**Don't forget to press "Save"!!**
 
 ### Step 3: Code
 
 Now you need to get the code!
 
-Create a new sketch. Then navigate [here](https://github.com/OtagoPolytechnic/third-year-studio-2024-fresh-air/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/Connect_TTN_OTAA.ino) and copy the code into your sketch.
+**Create a new sketch**. Then navigate [here](https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/Connect_TTN_OTAA.ino) and **copy the code** into your sketch.
 
-Save your sketch (name it something descriptive that you'll remember!) and create a new file in the sketch folder called `config.h`.
+**Save** your sketch (name it something descriptive that you'll remember!) and **create a new file in the _same_ sketch folder** called `config.h`.
 
-Open that file in your Arduino IDE (make sure your .ino file is also open) and navigate [here](https://github.com/OtagoPolytechnic/third-year-studio-2024-fresh-air/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/config.h), and copy the code into your config file.
+**Open that config file in your Arduino IDE** (_make sure your .ino file is also open_) and navigate [here](https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/config.h), and **copy the code into your config file**.
 
-Edit the TTN keys (Lines 15-25). To get your keys, go into your new device's TTN page -> Device Overview tab, and scroll to the "Activation Information". Copy your JoinEUI and DevEUI as is into the corresponding variable. For DevEUI, keep the `0x` in front of the value.
+**Edit the TTN keys (Lines 15-25)**. To get your keys, go into your **new device's TTN page -> Device Overview tab**, and scroll to the **"Activation Information"**. **Copy your JoinEUI and DevEUI** as is into the corresponding variable. For DevEUI, **keep the `0x` in front of the value.**
 
-For AppKey and NwkKey, click the eye icon, then the </> icon, and then copy and paste into corresponding variable.
+For **AppKey and NwkKey, click the eye icon, then the </> icon**, and then copy and paste into corresponding variable.
 
-Then, update the line near the top where the radio variable is declared and input your board's CS, IRQ/DIO, RST, and GPIO pins in that order:
-```
-# Example for T3 V2.1.6.1 model
-SX1276 radio = new Module(18, 26, 23, 33);
-```
+It should look like this:
+
+<div>
+<img src="https://github.com/user-attachments/assets/c71c5e00-47ff-4a06-9878-b9975f29f07a" width="800"/>
+</div>
+
+Check that line 8 in your config file looks like this:
+
+<div>
+<img src="https://github.com/user-attachments/assets/089e2fb0-c1b5-4aed-a562-f189d6caf102" width="700"/>
+</div>
+
+
 
 ### Upload the code
 
-Upload code to your module. Then, open your Serial Monitor and navigate to the Live Data tab in TTN. You should see it fail to join at first and succeed on the next try.
+Upload code to your module. Then, open your Serial Monitor. You should see it fail to join at first and succeed on the next try.
+
+Head to the `Live Data` tab in your TTN console and you should see your LoRa module connecting and sending 2 random numbers per uplink.
+
+Your data should look something (not exactly) like this:
+
+<div>
+<img src="https://github.com/user-attachments/assets/54520a9b-ca9f-4dde-9638-0bc911627617" width="700" />
+</div>
 
 <hr/>
 
@@ -117,72 +163,13 @@ Upload code to your module. Then, open your Serial Monitor and navigate to the L
 
 # 🚧 Adding Device to the App (to be added)
 
-# Deprecated
-
-Below is instructions on how to use the LilyGo TTN module example code:
-
-If you haven't already register your Lora module on The Things Network on your own account using this tutorial starting at "[Onboarding to The Things Stack](https://www.thethingsindustries.com/docs/hardware/devices/models/lilygo-lora32/)" Note: We are using Frequency plan ``Australia 915-928 MHz, FSB 2 (used by TTN)`` and ``Regional Parameter revision A``
-
-### Step 1:
-Clone repo and select branch lilygo-test-code, open the folder LilyGo-persistence.
-
-### Step 2:
-There should be 2 files: LilyGo-persistence.ino and config.h. Ensure you open the LilyGo-persistence.ino file in the same folder as config.h
-
-### Step 3:
-Once opened in the Arduino IDE there will be 2 tabs, ``LilyGo-persistence.ino`` and ``config.h``. In the config.h tab is where you add your device TTN credentials:
-![image](https://github.com/user-attachments/assets/fb11d238-676d-4577-b4ca-4bd5145ab776)
-
-### Step 4:
-Upload the code to your LilyGo module.
-On your TTN cloud console head to Payload formatters, Use custom Javascript formatter
-Copy and paste this in:
-``
-function decodeUplink(input) {
-    var value1 = input.bytes[0];
-    var value2 = (input.bytes[1] << 8) | input.bytes[2];
-    return {
-        data: {
-            value1: value1,
-            value2: value2
-        }
-    };
-}
-``
-![payloadTTN](https://github.com/user-attachments/assets/ae6c9883-6274-440d-9b90-2635876638dd)
-![image](https://github.com/user-attachments/assets/5d0e133a-e930-4555-b563-e4a947ef0244)
-
-# Step 5:
-Head to ``Live Data`` in you TTN console and you should see your LoRa module connecting and sending 2 random numbers per uplink.
+<hr/>
 
 # Troubleshooting
-* ``DevNonce is too small``
+* `DevNonce is too small`
   * If you get this issue head to your end device settings:
 ![settingsTTN](https://github.com/user-attachments/assets/bfaae824-6b49-4f4c-97bb-66eec2c00571)
 Then head to Join Settings, click expand and then tick the setting ``Resets join nonces``:
 ![joinNonce](https://github.com/user-attachments/assets/da2e9725-b617-4b6f-afb3-a220b6d3a4a3)
 Hit save settings down the bottom and see if your device connects.
 If your device connects you can then uncheck that setting and all should work from there.
-
-
-
-# Old (Evedence)
-
-### Step 1:
-Select branch lilygo-test-code, find the folder LilyGo example code.
-
-### Step 2:
-There should be 2 folders within the LilyGo example code folder. Open the libraries folder and in your Arduino IDE install the 3 libraries (RadioLib, U8g2, XPowersLIB)
-
-### Step 3: 
-If you haven't already register your Lora module on The Things Network on your own account using this tutorial starting at "[Onboarding to The Things Stack](https://www.thethingsindustries.com/docs/hardware/devices/models/lilygo-lora32/)" Note: We are using Frequency plan Australia 915-928 MHz, FSB 2 (used by TTN).
-
-Open the RadioLib_OTAA_923 folder and then the RadioLib_OTAA_923.ino file.
-
-### Step 4:
-With in code enter your unique TTN credentials to here: 
-![image](https://github.com/user-attachments/assets/f7b763db-e49e-4a1f-ae4b-cea5abed8237)
-I have added some comments trying my best to understand and explain certain steps. This is all you should need to change so upload the code to your LilyGo LoRa32 board.
-
-Note: As there is large config files compiling takes quite awhile. 
-Note: This example code is not the best so your device will take time before it connects to the TTN network. If you are within coverage let it fail to connect for 10 or so minuets before giving up.
