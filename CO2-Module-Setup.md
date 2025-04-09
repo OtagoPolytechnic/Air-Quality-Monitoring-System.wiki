@@ -7,7 +7,6 @@
 * [:construction: CO2 Software Instructions (to be added)](#-co2-software-instructions-to-be-added)
 * [:construction: Adding Device to the App (to be added)](#adding-device-to-the-app-to-be-added)
 * [Troubleshooting](#troubleshooting)
-* [Deprecated Work](#deprecated)
 
 # Connect LilyGo to TheThingsNetwork
 
