@@ -1,5 +1,7 @@
 Here we list the technologies used and justify why we chose to use them.
 
+Research here: https://docs.google.com/document/d/10VE9JVAf2EToZlwPcisKHPzI0QM7LUKEtz-x0vRxqYc/edit?usp=sharing
+
 # LoRa Board
 Our project uses LoRaWAN technology to communicate with TheThingsNetwork and our API service. To do this, a device that has LoRa capabilities is needed to send and receive data for LoRa-based communication.
 
