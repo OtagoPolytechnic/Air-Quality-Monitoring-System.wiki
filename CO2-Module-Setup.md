@@ -30,7 +30,7 @@ If you're using a different model, you will need to find the CS, DIO/IRQ (interr
 
 ### Step 1: IDE Setup
 
-In the ArduinoIDE, click the **second icon in the left-hand menu** (Boards Manager) or select **Tools -> Board: -> Boards Manager…**, then search **esp32** in the search field, select the latest releases and click install.
+1. In the ArduinoIDE, click the **second icon in the left-hand menu** (Boards Manager) or select **Tools -> Board: -> Boards Manager…**, then search **esp32** in the search field, select the latest releases and click install.
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/a5dac74a-46bf-4fcb-8bae-97d6fe66ac76" width="400"/>
@@ -38,7 +38,7 @@ In the ArduinoIDE, click the **second icon in the left-hand menu** (Boards Manag
 
 <hr/>
 
-Then, Open **File -> Preferences**, then click the icon next to the **"Additional Boards Manager URLs"** section and paste the following: 
+2. Then, Open **File -> Preferences**, then click the icon next to the **"Additional Boards Manager URLs"** section and paste the following: 
 
 `https://espressif.github.io/arduino-esp32/package_esp32_index.json`
 
@@ -50,11 +50,11 @@ Then, Open **File -> Preferences**, then click the icon next to the **"Additiona
 
 <hr/>
 
-Connect the board to your computer with a micro USB cable.
+3. Connect the board to your computer with a micro USB cable.
 
-Click the **Select Board drop down** (or go to the tools menu), select your COM port, **Click Select Other Board and Port -> Search "lora32" -> Select "TTGO LoRa32-OLED" -> Click OK**
+4. Click the **Select Board drop down** (or go to the tools menu), select your COM port, **Click Select Other Board and Port -> Search "lora32" -> Select "TTGO LoRa32-OLED" -> Click OK**
 
-Click **Tools -> Board Revision -> TTGO LoRa32 V2.1 (1.6.1)**
+5. Click **Tools -> Board Revision -> TTGO LoRa32 V2.1 (1.6.1)**
 
 <div align="center">
 
@@ -70,13 +70,13 @@ Ensure you're logged in to _your personal TTN account_. Make a new application w
 
 > **Note:** you DO NOT need to make a new application if you're using the opiot account. You will still need to make a new device within the selected application though.
 
-Within the selected application, navigate to **End Devices -> Register End Device**. 
+1. Within the selected application, navigate to **End Devices -> Register End Device**. 
 
-In the **End device type section, under Input Method**, select the `Enter end device specifics manually option`.
+2. In the **End device type section, under Input Method**, select the `Enter end device specifics manually option`.
 
 <img src="https://github.com/user-attachments/assets/5e447ab5-62c5-4019-aae0-4e50af358924" width="400"/>
 
-Configure the following details:
+3. Configure the following details:
 
 * LoRaWAN version: **LoRaWAN Specification 1.1.0**
 * Regional parameters version: **RP001 Regional Parameters 1.1 revision B**
@@ -86,9 +86,9 @@ For the **Provisioning information**, enter the following details:
 * JoinEUI: 0000000000000000
 * DevEUI, AppKey & NwkKey: **Generate by clicking the Generate button.**
 
-After configuring your device, **select the Register end device button**.
+4. After configuring your device, **select the Register end device button**.
 
-Done! Now in your new device, head to the **Payload Formatters tab -> Use custom JavaScript formatter**
+5. Done! Now in your new device, head to the **Payload Formatters tab -> Use custom JavaScript formatter**
 
 Copy and paste this in:
 
@@ -113,19 +113,19 @@ function decodeUplink(input) {
 
 </div>
 
-**Don't forget to press "Save"!!**
+6. **Don't forget to press "Save"!!**
 
 ### Step 3: Code
 
 Now you need to get the code!
 
-**Create a new sketch**. Then navigate [here](https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/Connect_TTN_OTAA.ino) and **copy the code** into your sketch.
+1. **Create a new sketch**. Then navigate [here](https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/Connect_TTN_OTAA.ino) and **copy the code** into your sketch.
 
-**Save** your sketch (name it something descriptive that you'll remember!) and **create a new file in the _same_ sketch folder** called `config.h`.
+2. **Save** your sketch (name it something descriptive that you'll remember!) and **create a new file in the _same_ sketch folder** called `config.h`.
 
-**Open that config file in your Arduino IDE** (_make sure your .ino file is also open_) and navigate [here](https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/config.h), and **copy the code into your config file**.
+3. **Open that config file in your Arduino IDE** (_make sure your .ino file is also open_) and navigate [here](https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/config.h), and **copy the code into your config file**.
 
-**Edit the TTN keys (Lines 15-25)**. To get your keys, go into your **new device's TTN page -> Device Overview tab**, and scroll to the **"Activation Information"**. **Copy your JoinEUI and DevEUI** as is into the corresponding variable. For DevEUI, **keep the `0x` in front of the value.**
+4. **Edit the TTN keys (Lines 15-25)**. To get your keys, go into your **new device's TTN page -> Device Overview tab**, and scroll to the **"Activation Information"**. **Copy your JoinEUI and DevEUI** as is into the corresponding variable. For DevEUI, **keep the `0x` in front of the value.**
 
 For **AppKey and NwkKey, click the eye icon, then the </> icon**, and then copy and paste into corresponding variable.
 
@@ -135,7 +135,7 @@ It should look like this:
 <img src="https://github.com/user-attachments/assets/c71c5e00-47ff-4a06-9878-b9975f29f07a" width="800"/>
 </div>
 
-Check that line 8 in your config file looks like this:
+5. Check that line 8 in your config file looks like this:
 
 <div>
 <img src="https://github.com/user-attachments/assets/089e2fb0-c1b5-4aed-a562-f189d6caf102" width="700"/>
@@ -145,9 +145,9 @@ Check that line 8 in your config file looks like this:
 
 ### Upload the code
 
-Upload code to your module. Then, open your Serial Monitor. You should see it fail to join at first and succeed on the next try.
+1. Upload code to your module. Then, open your Serial Monitor. You should see it fail to join at first and succeed on the next try.
 
-Head to the `Live Data` tab in your TTN console and you should see your LoRa module connecting and sending 2 random numbers per uplink.
+2. Head to the `Live Data` tab in your TTN console and you should see your LoRa module connecting and sending 2 random numbers per uplink.
 
 Your data should look something (not exactly) like this:
 
