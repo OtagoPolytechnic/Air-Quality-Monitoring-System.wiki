@@ -1,3 +1,17 @@
+# How to run tests  
+  
+  
+## Cypress  
+  
+## Local  
+  
+## Selenium   
+  
+## Jest  
+  
+## CI pipeline editing   
+  
+  
 # Test Plan
 ## Cypress tests =
 * Login and register tests.
