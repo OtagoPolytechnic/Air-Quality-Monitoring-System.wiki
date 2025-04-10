@@ -49,7 +49,7 @@ A collaborative, dynamic hardware research doc
 
   
    
-### Meeting with Krissi        6/03/25  
+## Meeting with Krissi        6/03/25  
   
  
 Wants to check the accuracy of sensors – is the sensor being on the desk near the computer affecting the temperature reading? It doesn’t have to be   scientifically accurate but a consistent reading for each room so you can see if the room is much hotter than normal/the C02 level is much higher  
@@ -71,7 +71,7 @@ You can do this by breathing on them and looking at the graph suddenly going up�
 How long do the sensors last? We would ideally like to set it up so it runs for a few years after we leave  
 Would like the temps displayed differently – maybe displayed in a different graph and have a button that toggles between C02 and temp?  
  
-### Meeting with Elise 6/03/25  
+## Meeting with Elise 6/03/25  
   
 Below are notes **Liz** wrote listing Elise's suggestions.  
 
