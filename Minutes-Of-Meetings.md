@@ -36,13 +36,11 @@ We had good workflow and good teamwork
   
 Communication with product owners was good  
 Documentation is a bit difficult because things change so quickly  
-
-   
 We all developed a better understanding of the codebase  
-
 We had good team communication  
-  
-SMART goals for future sprints   
+
+### SMART goals for Sprint 2  
+   
 Clear out the old stuff from the wiki  
 Book in a meeting with the product owners Re:Graphs  
 A collaborative, dynamic hardware research doc  
