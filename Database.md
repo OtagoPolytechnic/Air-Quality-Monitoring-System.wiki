@@ -1,3 +1,0 @@
-# Database Backups
-
-The database backups are done all automatically using crontab. The crontab runs three bash scripts called `BackupScript.sh`, `CopyBackup.sh` and `RemoveoldBackups.sh`. These three scripts run at 12:01am, 12:03am and 12:02am respectively. The scripts are located in a folder called `backup` on the home directory of the live VM and the `RemoveOldBackups.sh` also lives on the database backup VM in the same directory structure as well. You can find the backup scripts in the folder called `Bash Scripts` in the Fresh Air repo.
