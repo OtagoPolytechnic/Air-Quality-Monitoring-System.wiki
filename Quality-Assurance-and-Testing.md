@@ -9,8 +9,6 @@ To test the cypress tests follow the backend documentation project setup until t
   
 To run the tests, you will need to make sure you are in the frontend folder if you are not then run the command cd frontend. Once in the frontend you will need to run npm run test to run all the local tests.
   
-
-## Selenium   
   
 ## Jest  
   
