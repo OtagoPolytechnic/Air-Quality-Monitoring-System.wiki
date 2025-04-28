@@ -3,7 +3,8 @@
   
 ## Cypress  
   
-To test the cypress tests follow the backend documentation project setup 
+To test the cypress tests follow the backend documentation project setup  
+  
  https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/wiki/Backend-Documentation  
 until the seed then enter  
   
