@@ -20,7 +20,11 @@ Then in the frontend enter
   
 ## Local  
   
-To run the tests, you will need to make sure you are in the frontend folder if you are not then run the command cd frontend. Once in the frontend you will need to run npm run test to run all the local tests.
+To run the tests, you will need to make sure you are in the frontend folder if you are not then run the command cd frontend. Once in the frontend you will need to run 
+  
+`npm run test `   
+  
+to run all the local tests  
   
   
 ## Jest  
