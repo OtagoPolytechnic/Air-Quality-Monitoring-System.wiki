@@ -3,15 +3,17 @@
   
 ## Cypress  
   
-To test the cypress tests follow the backend documentation project setup  
+To run the Cypress tests, follow the backend documentation project setup here  
   
- https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/wiki/Backend-Documentation  
+https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/wiki/Backend-Documentation  
   
-until the seed then enter  
+Until the seed then enter  
   
-` npm run seed:cypress `  
+`npm run seed:cypress`  
   
-Follow the rest of the backend documentation setup. Then in the frontend enter  
+Follow the rest of the backend documentation setup  
+  
+Then in the frontend enter  
   
 `npx cypress open`  
   
