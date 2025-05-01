@@ -9,7 +9,7 @@ Is anticipating the arrival of new hardware
   
 Working on data points of the graphs specifically the x-axis  
 ### QA  
-Installed jest and updated the readme to be of assistance to the next cohort to take over the project  
+Installed jest and updated the readme to be of assistance to the next cohort that will take over the project  
   
 
 
