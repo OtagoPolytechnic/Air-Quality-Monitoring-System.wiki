@@ -1,3 +1,18 @@
+## Sprint 3 Retrospective  
+### 1/05/2025    
+  
+### Hardware  
+  
+Is anticipating the arrival of new hardware  
+  
+### Dev
+  
+Working on data points of the graphs specifically the x-axis  
+### QA  
+Installed jest and updated the readme to be of assistance to the next cohort to take over the project  
+  
+
+
 ## Sprint 2 Retrospective  
 ### 3/04/25  
   
