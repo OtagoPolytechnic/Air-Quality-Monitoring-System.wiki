@@ -28,8 +28,7 @@ to run all the local tests
   
   
 ## Jest  
-  
-## CI pipeline editing   
+   
   
   
     
