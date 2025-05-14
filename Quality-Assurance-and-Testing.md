@@ -27,7 +27,21 @@ To run the tests, you will need to make sure you are in the frontend folder if y
 to run all the local tests  
   
   
-## Jest  
+## Selenium  
+  
+In order to run the selenium tests change to branch 
+selenium-tests the close the IDE.   
+  
+Go into the repo then the 'frontend' folder  
+  
+From here click into the 'Air Quality Monitoring Tests' folder, locate the Air-Quality-Monitoring-System-Tests.sln and open with Visual Studio  
+  
+Right click on the Test Method code block as indicated below and click 'Run Test' from the menu  
+  
+![{BE4347E4-4019-45A4-8A78-71831951EF35}](https://github.com/user-attachments/assets/ad6a0565-f8e8-484e-bebd-781d87e49c6e)
+
+  
+
    
   
   
