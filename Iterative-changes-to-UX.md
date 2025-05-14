@@ -1,1 +1,0 @@
-This page is a 'living document' created to keep track of how the UX of our app changes over the course of its life
