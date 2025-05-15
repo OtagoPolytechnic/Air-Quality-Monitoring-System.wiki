@@ -28,7 +28,7 @@ Some downsides of manual calibrating include having to have scheduled downtime t
 1. Allow for the classroom to ventilate (best time early morning before classes or late at night well after the last class)
 1. Gather all the room sensors
 1. For convenience remove their casing so the CO2 sensor is easily accessible (Make sure you keep casing close as to not forget what device is what)
-1. Leave the sensors close to each other powered on preferably by a open window or in a place with good air flow
+1. Leave the sensors close to each other powered on, preferably by a open window or in a place with good air flow
 1. Leave sensors for at least 20 minutes, longer the better
 1. When ready get a M-M jumper wire and one by one connect pin HD to GND for at least 7 seconds (See image below for pin layout)
 1. When all are done leave the room again for a while and check they are reading around 400ppm (+-100ppm)
