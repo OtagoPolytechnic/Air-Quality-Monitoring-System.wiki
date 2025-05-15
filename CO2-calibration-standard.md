@@ -1,6 +1,6 @@
 ### Why calibration is needed
 
-Overtime sensors drift from manual and factory calibration as the sensor components wear. This means sensor reading accuracy is compromised. You cannot reliably compare different classrooms to each other and could mislead end users.
+Overtime sensors drift from manual and factory calibration as the sensor components wear. This means sensor reading accuracy is compromised. You cannot reliably compare different classrooms to each other and could mislead our end users.
 
 ### MH-Z19B
 
