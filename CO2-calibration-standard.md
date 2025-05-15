@@ -22,7 +22,9 @@ Some downsides of manual calibrating include having to have scheduled downtime t
 
 ***
 
-### How to manually calibrate the MH-Z19B (currently only tested on 2024 CO2 sensors on the Adafruit feather 32u4 boards)
+### How to manually calibrate the MH-Z19B
+
+****❗Only tested on 2024 CO2 room devices using the Adafruit feather 32u4 boards with auto calibration set to false (Arduino sketch in repo)❗****
 
 1. Prepare a empty classroom with as many windows open with good ventilation
 1. Allow for the classroom to ventilate (best time early morning before classes or late at night well after the last class)
