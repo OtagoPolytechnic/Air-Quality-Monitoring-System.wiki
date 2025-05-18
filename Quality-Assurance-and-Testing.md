@@ -34,9 +34,12 @@ selenium-tests the close the IDE.
   
 Go into the repo then the 'frontend' folder  
   
-From here click into the 'Air Quality Monitoring Tests' folder, locate the Air-Quality-Monitoring-System-Tests.sln and open with Visual Studio  
+From here click into the 'Air Quality Monitoring Tests' folder, locate the Air-Quality-Monitoring-System-Tests.csproj and open with Visual Studio  
+   
+![image](https://github.com/user-attachments/assets/9e6112c3-56d1-423d-bcd0-b5b341e71e30)
+
   
-Right click on the Test Method code block as indicated below and click 'Run Test' from the menu  
+Find the test that you want to run and right click on the Test Method code block as indicated below select 'Run Test' from the menu  
   
 ![{BE4347E4-4019-45A4-8A78-71831951EF35}](https://github.com/user-attachments/assets/ad6a0565-f8e8-484e-bebd-781d87e49c6e)
 
