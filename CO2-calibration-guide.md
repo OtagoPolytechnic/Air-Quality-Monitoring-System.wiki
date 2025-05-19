@@ -1,6 +1,6 @@
 ### Why calibration is needed
 
-Overtime sensors drift from manual and factory calibration as the sensor components wear. This means sensor reading accuracy is compromised. You cannot reliably compare different classrooms to each other and could mislead our end users.
+Overtime sensors drift from factory calibration as the sensor components wear. This means sensor reading accuracy is compromised. You cannot reliably compare different classrooms to each other and could mislead our end users.
 
 ### MH-Z19B
 
@@ -46,4 +46,11 @@ Tips:
 
 ### How long does manual calibration last?
 
-At the moment this is unknown, when sensors are manually calibrated occasional accuracy testing will be required, following steps 1-6 and check they still read within +-250ppm _(To be decided)_ otherwise they may need bulk manual calibration again. Make sure to log each test and note each room sensor trends (out of the group take the sensor reading middle of highest and lowest sensor as average and how each sensor drifts from that).
+It has been a week and devices have been power cycled multiple times and kept calibration. No noticeable deviation between readings, co2-03 have been reading consistently a little higher however it was the last to be calibrated and could have been influenced slightly by me when calibrating 04 and 05 first. This backs up the need to be mindful of breathing around sensors when calibrating. 
+
+Given the its been a week and no change between readings, the next test will be to calibrate them all again, put in their own classrooms and brought back to a testing environment after about a month to test accuracy.
+
+### How to test accuracy periodically after calibration?
+
+Follow steps 1-6 and check they still read within +-250ppm _(To be decided)_. If one or more devices read consistently high or low than the rest then a bulk manual calibration will be needed again. 
+Make sure to log each test and note each room sensor trends (take the median of the readings and record which devices are reading higher/lower and record by how much).
