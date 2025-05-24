@@ -42,7 +42,12 @@ From here click into the 'Air Quality Monitoring Tests' folder, locate the Air-Q
 Find the test that you want to run and right click on the Test Method code block as indicated below select 'Run Test' from the menu  
   
 ![{BE4347E4-4019-45A4-8A78-71831951EF35}](https://github.com/user-attachments/assets/ad6a0565-f8e8-484e-bebd-781d87e49c6e)
-
+  
+Once the test has been run, you can see the results in 'Test Explorer'  
+  
+![image](https://github.com/user-attachments/assets/b9143c99-80cd-4f2b-9a43-21df5a121964)
+  
+If you don't see 'Test Explorer' it can be opened by going to 'Test' from the menu then clicking 'Test Explorer'
   
 
    
