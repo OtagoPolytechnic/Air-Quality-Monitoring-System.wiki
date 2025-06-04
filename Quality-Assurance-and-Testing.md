@@ -1,3 +1,32 @@
+# Test Plan
+
+## Cypress Tests
+- Login and register tests  
+- Test the admin panel features  
+- Error handling tests  
+- Test the settings and the background colour with it  
+
+## Component Tests
+- Update Admin Table and Blocks Table tests to test the CRUD functions when implemented  
+- Add the User Table test and test the CRUD functions and rendering  
+- Test the offline mode for sensors renders  
+- Test the last 24 hours button  
+- Test the login and logout features  
+
+## Selenium Tests
+- Test routes  
+- Test login and logout  
+
+## Manual Testing
+- Perform manual testing to ensure all features function as expected  
+- Verify UI elements, data rendering, and interactions  
+- Check for any unexpected behavior not covered by automated tests  
+
+## User Tests
+- Give the application to the user and observe and analyze their behavior to improve application  
+- Test if the user can go to and see the last week of a specific sensor  
+
+  
 # How to run tests  
   
   
@@ -56,25 +85,5 @@ If you don't see 'Test Explorer' it can be opened by going to 'Test' from the me
     
   
  
-# Test Plan  
-  
-###  Cypress tests   
-  
-* Login and register tests
-* Test the admin panel features
-* Error handling tests
-* Test the settings and the background colour with it
 
-###  Component tests    
-  
-* Update Admin Table and Blocks Table tests to test the crud functions when implemented
-* Add the User Table test and test the crud functions and rendering
-* Test the offline mode for sensors renders
-* Test the last 24 hours button
-* Test the login and logout features
-
-###  User tests  
-  
-* Give the application to the user and observe and analyze their behavior to improve application
-* Test if the user can go to and see the last week of a specific sensor
   
