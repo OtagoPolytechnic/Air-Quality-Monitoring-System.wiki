@@ -26,6 +26,50 @@
 - Give the application to the user and observe and analyze their behavior to improve application  
 - Test if the user can go to and see the last week of a specific sensor  
 
+# Manual Website Testing Checklist
+
+## 1. Functionality Testing
+- [ ] Verify all links (internal and external) work correctly.  
+- [ ] Check login/logout workflows.  
+- [ ] Confirm that buttons and controls perform their intended actions.  
+
+## 2. UI/UX Testing
+- [ ] Check page layouts on different screen sizes (responsive design).  
+- [ ] Verify that fonts, colors, and styles are consistent.  
+- [ ] Test navigation menus.  
+- [ ] Ensure images and icons load correctly and are clear.  
+- [ ] Check that text content is readable and free of typos.  
+
+## 3. Performance Testing
+- [ ] Load pages and observe if they load quickly.  
+- [ ] Navigate through the website to check for any slow responses.  
+- [ ] Test the website under different network speeds if possible.  
+
+## 4. Compatibility Testing
+- [ ] Test the website on multiple browsers (Chrome, Firefox, Safari, Edge).  
+- [ ] Test on different devices (desktop, tablet, mobile).  
+- [ ] Verify cross-browser consistency in layout and functionality.  
+
+## 5. Security Testing
+- [ ] Test that user authentication is working properly.  
+- [ ] Check for proper session management (e.g., session expires after logout).  
+- [ ] Verify that sensitive data is not exposed (e.g., passwords, personal info).  
+
+## 6. Error Handling
+- [ ] Check how the site handles invalid inputs or missing fields.  
+- [ ] Verify user-friendly error messages are displayed.  
+- [ ] Test how the website handles broken links or server errors.  
+
+## 7. Accessibility Testing
+- [ ] Check if the website can be navigated using a keyboard.  
+- [ ] Verify that images have descriptive alt texts.  
+- [ ] Test color contrast to ensure readability for visually impaired users.  
+
+<br>
+<br>
+<br>
+<br>
+<br>
   
 # How to run tests  
   
