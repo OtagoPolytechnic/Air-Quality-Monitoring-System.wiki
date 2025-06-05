@@ -132,6 +132,8 @@ Now you need to get the code!
 
 1. **Create a new sketch**. Then navigate [here](https://github.com/OtagoPolytechnic/Air-Quality-Monitoring-System/blob/liz-lilygo-work/hardware/Connect_TTN_OTAA/Connect_TTN_OTAA.ino) and **copy the code** into your sketch.
 
+**LEGACY DEVICE CODE** https://drive.google.com/drive/folders/1GD2Gc_5FPA3mIOz5uPzMBbV_UnKvAdes?usp=sharing
+
 <hr/>
 
 2. **Save** your sketch (name it something descriptive that you'll remember!) and **create a new file in the _same_ sketch folder** called `config.h`.
