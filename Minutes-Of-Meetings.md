@@ -1,3 +1,34 @@
+## Final Sprint Retrospective  
+### 29/05/2025    
+  
+### Things that went well
+
+Good team coordination 
+
+Targeting low hanging fruit
+
+Completing tasks within sprint 
+
+Wasn’t a stressful sprint 
+
+Getting new features implemented
+
+Plants secured 
+  
+### Things that could be better
+
+Time management 
+
+Balancing other classes 
+
+End of semester blues
+  
+### Things to implement next time as an improvement 
+
+Setting goals for time period 
+
+No out of get started faze we can
+
 ## Sprint 3 Retrospective  
 ### 1/05/2025    
   
