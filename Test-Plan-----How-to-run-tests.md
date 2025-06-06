@@ -16,7 +16,15 @@
 ## Selenium Tests
 - Test routes  
 - Test login and logout  
-
+  
+[Pros and Cons of Selenium as an Automation Testing tool | GeeksforGeeks](https://www.geeksforgeeks.org/pros-and-cons-of-selenium-as-an-automation-testing-tool/)  
+  
+[Cypress vs Selenium: Key Differences | BrowserStack](https://www.browserstack.com/guide/cypress-vs-selenium)
+  
+Selenium is especially useful for regression testing—making sure new code doesn't break existing features  
+It's also free to use and has a large community—lots of plugins, integrations (e.g., CI/CD tools), and help available  
+  
+  
 ## Manual Testing
 - Perform manual testing to ensure all features function as expected  
 - Verify UI elements, data rendering, and interactions  
