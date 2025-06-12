@@ -19,6 +19,8 @@ The following are instructions on how to upload to the servers and a step-by-ste
 
 * You'll need the login credentials from the `"FreshAirKeyPass" keepass file` under the title `"Staging Server Login"`.
 
+* If the VM runs out of space run ```docker system prune --all --force``` which will delete non running containers
+
 Tools used: puTTY, GitHub, KeePass
 
 ## 1. Merging to Staging
